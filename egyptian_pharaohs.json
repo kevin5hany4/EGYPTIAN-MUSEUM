@@ -1,0 +1,568 @@
+[
+  {
+    "name": {
+      "en": "Narmer (Menes)",
+      "ar": "نارمر (مينا)"
+    },
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Narmer_Palette.jpg",
+    "description": {
+      "en": "An early Egyptian ruler traditionally associated with the unification of Upper and Lower Egypt.",
+      "ar": "حاكم مصري مبكر ارتبط تقليديًا بتوحيد مصر العليا ومصر السفلى."
+    },
+    "birth": {
+      "en": "Unknown",
+      "ar": "غير معروف"
+    },
+    "death": {
+      "en": "Around 3050 BCE (estimated)",
+      "ar": "حوالي 3050 قبل الميلاد (تقديريًا)"
+    },
+    "reign_start": {
+      "en": "Around 3100 BCE",
+      "ar": "حوالي 3100 قبل الميلاد"
+    },
+    "reign_end": {
+      "en": "Around 3050 BCE",
+      "ar": "حوالي 3050 قبل الميلاد"
+    },
+    "reign_duration": {
+      "en": "Approximately 30 years (uncertain)",
+      "ar": "حوالي 30 عامًا (غير مؤكد)"
+    },
+    "era": {
+      "en": "Early Dynastic Period",
+      "ar": "عصر بداية الأسرات"
+    },
+    "dynasty": {
+      "en": "First Dynasty",
+      "ar": "الأسرة الأولى"
+    },
+    "capital": {
+      "en": "Memphis",
+      "ar": "منف"
+    },
+    "achievements": {
+      "en": [
+        "Unified Upper and Lower Egypt (traditionally attributed to him).",
+        "Established the foundations of the Egyptian state.",
+        "Associated with the famous Narmer Palette."
+      ],
+      "ar": [
+        "ارتبط اسمه تقليديًا بتوحيد مصر العليا ومصر السفلى.",
+        "وضع أسس الدولة المصرية.",
+        "ارتبط بلوحة نارمر الشهيرة."
+      ]
+    }
+  },
+  {
+    "name": {
+      "en": "Djoser",
+      "ar": "زوسر"
+    },
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Step_Pyramid_of_Djoser.jpg",
+    "description": {
+      "en": "A Third Dynasty king whose Step Pyramid at Saqqara is one of Egypt's earliest monumental stone buildings.",
+      "ar": "ملك من الأسرة الثالثة، ويُعد هرمه المدرج في سقارة من أقدم المباني الحجرية الضخمة في مصر."
+    },
+    "birth": {
+      "en": "Unknown",
+      "ar": "غير معروف"
+    },
+    "death": {
+      "en": "Around 2648 BCE",
+      "ar": "حوالي 2648 قبل الميلاد"
+    },
+    "reign_start": {
+      "en": "Around 2667 BCE",
+      "ar": "حوالي 2667 قبل الميلاد"
+    },
+    "reign_end": {
+      "en": "Around 2648 BCE",
+      "ar": "حوالي 2648 قبل الميلاد"
+    },
+    "reign_duration": {
+      "en": "Approximately 19 years",
+      "ar": "حوالي 19 عامًا"
+    },
+    "era": {
+      "en": "Old Kingdom",
+      "ar": "الدولة القديمة"
+    },
+    "dynasty": {
+      "en": "Third Dynasty",
+      "ar": "الأسرة الثالثة"
+    },
+    "capital": {
+      "en": "Memphis",
+      "ar": "منف"
+    },
+    "achievements": {
+      "en": [
+        "Built the Step Pyramid at Saqqara.",
+        "Commissioned one of the earliest large stone complexes in Egypt.",
+        "His reign marked an important development in Egyptian architecture."
+      ],
+      "ar": [
+        "بنى الهرم المدرج في سقارة.",
+        "أنشأ واحدًا من أقدم المجمعات الحجرية الضخمة في مصر.",
+        "شهد عصره تطورًا مهمًا في العمارة المصرية."
+      ]
+    }
+  },
+  {
+    "name": {
+      "en": "Khufu",
+      "ar": "خوفو"
+    },
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Khufu_CEM.jpg",
+    "description": {
+      "en": "The Fourth Dynasty pharaoh who commissioned the Great Pyramid of Giza.",
+      "ar": "فرعون من الأسرة الرابعة أمر ببناء الهرم الأكبر في الجيزة."
+    },
+    "birth": {
+      "en": "Unknown",
+      "ar": "غير معروف"
+    },
+    "death": {
+      "en": "Around 2566 BCE",
+      "ar": "حوالي 2566 قبل الميلاد"
+    },
+    "reign_start": {
+      "en": "Around 2589 BCE",
+      "ar": "حوالي 2589 قبل الميلاد"
+    },
+    "reign_end": {
+      "en": "Around 2566 BCE",
+      "ar": "حوالي 2566 قبل الميلاد"
+    },
+    "reign_duration": {
+      "en": "Approximately 23 years",
+      "ar": "حوالي 23 عامًا"
+    },
+    "era": {
+      "en": "Old Kingdom",
+      "ar": "الدولة القديمة"
+    },
+    "dynasty": {
+      "en": "Fourth Dynasty",
+      "ar": "الأسرة الرابعة"
+    },
+    "capital": {
+      "en": "Memphis",
+      "ar": "منف"
+    },
+    "achievements": {
+      "en": [
+        "Commissioned the Great Pyramid of Giza.",
+        "Developed royal building projects.",
+        "Contributed to the architectural achievements of the Old Kingdom."
+      ],
+      "ar": [
+        "أمر ببناء الهرم الأكبر في الجيزة.",
+        "اهتم بالمشروعات المعمارية الملكية.",
+        "ساهم في الإنجازات المعمارية للدولة القديمة."
+      ]
+    }
+  },
+  {
+    "name": {
+      "en": "Hatshepsut",
+      "ar": "حتشبسوت"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/83/Statues_of_Hatshepsut%2C_Egyptian_Museum%2C_Cairo.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "description": {
+      "en": "A powerful Eighteenth Dynasty ruler who expanded trade and commissioned impressive temples, including at Deir el-Bahari.",
+      "ar": "حاكمة قوية من الأسرة الثامنة عشرة، وسعت التجارة وأمرت ببناء معابد رائعة، منها معبد الدير البحري."
+    },
+    "birth": {
+      "en": "Around 1507 BCE",
+      "ar": "حوالي 1507 قبل الميلاد"
+    },
+    "death": {
+      "en": "Around 1458 BCE",
+      "ar": "حوالي 1458 قبل الميلاد"
+    },
+    "reign_start": {
+      "en": "1479 BCE",
+      "ar": "1479 قبل الميلاد"
+    },
+    "reign_end": {
+      "en": "1458 BCE",
+      "ar": "1458 قبل الميلاد"
+    },
+    "reign_duration": {
+      "en": "Approximately 21 years",
+      "ar": "حوالي 21 عامًا"
+    },
+    "era": {
+      "en": "New Kingdom",
+      "ar": "الدولة الحديثة"
+    },
+    "dynasty": {
+      "en": "Eighteenth Dynasty",
+      "ar": "الأسرة الثامنة عشرة"
+    },
+    "capital": {
+      "en": "Thebes",
+      "ar": "طيبة"
+    },
+    "achievements": {
+      "en": [
+        "Organized a famous trading expedition to Punt.",
+        "Built the magnificent temple at Deir el-Bahari.",
+        "Expanded trade and economic activities.",
+        "Became one of ancient Egypt's most successful female rulers."
+      ],
+      "ar": [
+        "نظمت رحلة تجارية شهيرة إلى بلاد بونت.",
+        "بنت المعبد الرائع في الدير البحري.",
+        "وسعت التجارة والأنشطة الاقتصادية.",
+        "أصبحت واحدة من أبرز الحاكمات في مصر القديمة."
+      ]
+    }
+  },
+  {
+    "name": {
+      "en": "Thutmose III",
+      "ar": "تحتمس الثالث"
+    },
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Thutmosis_III_mummy_head.png",
+    "description": {
+      "en": "An Eighteenth Dynasty pharaoh known for successful military campaigns and the expansion of Egypt's empire.",
+      "ar": "فرعون من الأسرة الثامنة عشرة اشتهر بحملاته العسكرية الناجحة وتوسيع نفوذ الإمبراطورية المصرية."
+    },
+    "birth": {
+      "en": "Around 1481 BCE",
+      "ar": "حوالي 1481 قبل الميلاد"
+    },
+    "death": {
+      "en": "1425 BCE",
+      "ar": "1425 قبل الميلاد"
+    },
+    "reign_start": {
+      "en": "1479 BCE",
+      "ar": "1479 قبل الميلاد"
+    },
+    "reign_end": {
+      "en": "1425 BCE",
+      "ar": "1425 قبل الميلاد"
+    },
+    "reign_duration": {
+      "en": "Approximately 54 years, including co-regency",
+      "ar": "حوالي 54 عامًا، بما في ذلك فترة الحكم المشترك"
+    },
+    "era": {
+      "en": "New Kingdom",
+      "ar": "الدولة الحديثة"
+    },
+    "dynasty": {
+      "en": "Eighteenth Dynasty",
+      "ar": "الأسرة الثامنة عشرة"
+    },
+    "capital": {
+      "en": "Thebes",
+      "ar": "طيبة"
+    },
+    "achievements": {
+      "en": [
+        "Led successful military campaigns.",
+        "Expanded Egypt's empire.",
+        "Won the famous Battle of Megiddo.",
+        "Strengthened Egypt's international influence."
+      ],
+      "ar": [
+        "قاد حملات عسكرية ناجحة.",
+        "وسع الإمبراطورية المصرية.",
+        "حقق النصر في معركة مجدو الشهيرة.",
+        "عزز النفوذ الدولي لمصر."
+      ]
+    }
+  },
+  {
+    "name": {
+      "en": "Akhenaten",
+      "ar": "أخناتون"
+    },
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Akhenaten_statue.jpg",
+    "description": {
+      "en": "An Eighteenth Dynasty king who promoted the worship of the Aten and introduced major religious changes.",
+      "ar": "ملك من الأسرة الثامنة عشرة شجع عبادة آتون وأدخل تغييرات دينية كبيرة."
+    },
+    "birth": {
+      "en": "Around 1380 BCE",
+      "ar": "حوالي 1380 قبل الميلاد"
+    },
+    "death": {
+      "en": "Around 1336 BCE",
+      "ar": "حوالي 1336 قبل الميلاد"
+    },
+    "reign_start": {
+      "en": "Around 1353 BCE",
+      "ar": "حوالي 1353 قبل الميلاد"
+    },
+    "reign_end": {
+      "en": "Around 1336 BCE",
+      "ar": "حوالي 1336 قبل الميلاد"
+    },
+    "reign_duration": {
+      "en": "Approximately 17 years",
+      "ar": "حوالي 17 عامًا"
+    },
+    "era": {
+      "en": "New Kingdom",
+      "ar": "الدولة الحديثة"
+    },
+    "dynasty": {
+      "en": "Eighteenth Dynasty",
+      "ar": "الأسرة الثامنة عشرة"
+    },
+    "capital": {
+      "en": "Akhetaten (Amarna)",
+      "ar": "أخيتاتون (تل العمارنة)"
+    },
+    "achievements": {
+      "en": [
+        "Promoted the worship of the Aten.",
+        "Established a new capital at Akhetaten.",
+        "Introduced major religious and artistic changes.",
+        "Developed a distinctive artistic style."
+      ],
+      "ar": [
+        "شجع عبادة الإله آتون.",
+        "أنشأ عاصمة جديدة في أخيتاتون.",
+        "أدخل تغييرات دينية وفنية كبيرة.",
+        "طور أسلوبًا فنيًا مميزًا."
+      ]
+    }
+  },
+  {
+    "name": {
+      "en": "Tutankhamun",
+      "ar": "توت عنخ آمون"
+    },
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tutankhamun%27s_death_mask.jpg",
+    "description": {
+      "en": "The young pharaoh whose richly furnished tomb was discovered nearly intact in 1922.",
+      "ar": "الفرعون الشاب الذي اكتُشفت مقبرته الغنية بالمقتنيات شبه سليمة عام 1922."
+    },
+    "birth": {
+      "en": "Around 1341 BCE",
+      "ar": "حوالي 1341 قبل الميلاد"
+    },
+    "death": {
+      "en": "Around 1323 BCE",
+      "ar": "حوالي 1323 قبل الميلاد"
+    },
+    "reign_start": {
+      "en": "Around 1332 BCE",
+      "ar": "حوالي 1332 قبل الميلاد"
+    },
+    "reign_end": {
+      "en": "1323 BCE",
+      "ar": "1323 قبل الميلاد"
+    },
+    "reign_duration": {
+      "en": "Approximately 9 years",
+      "ar": "حوالي 9 سنوات"
+    },
+    "era": {
+      "en": "New Kingdom",
+      "ar": "الدولة الحديثة"
+    },
+    "dynasty": {
+      "en": "Eighteenth Dynasty",
+      "ar": "الأسرة الثامنة عشرة"
+    },
+    "capital": {
+      "en": "Memphis and Thebes",
+      "ar": "منف وطيبة"
+    },
+    "achievements": {
+      "en": [
+        "Restored traditional Egyptian religious practices.",
+        "Re-established the worship of traditional Egyptian gods.",
+        "Restored temples and religious institutions.",
+        "His tomb was discovered by Howard Carter in 1922."
+      ],
+      "ar": [
+        "أعاد الممارسات الدينية المصرية التقليدية.",
+        "أعاد عبادة الآلهة المصرية التقليدية.",
+        "رمم المعابد والمؤسسات الدينية.",
+        "اكتشف هوارد كارتر مقبرته عام 1922."
+      ]
+    }
+  },
+  {
+    "name": {
+      "en": "Seti I",
+      "ar": "سيتي الأول"
+    },
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Seti_I%2C_Abydos.jpg",
+    "description": {
+      "en": "A Nineteenth Dynasty ruler who restored temples and began the great temple complex at Abydos.",
+      "ar": "حاكم من الأسرة التاسعة عشرة رمم المعابد وبدأ إنشاء المجمع المعماري الكبير في أبيدوس."
+    },
+    "birth": {
+      "en": "Unknown",
+      "ar": "غير معروف"
+    },
+    "death": {
+      "en": "Around 1279 BCE",
+      "ar": "حوالي 1279 قبل الميلاد"
+    },
+    "reign_start": {
+      "en": "Around 1294 BCE",
+      "ar": "حوالي 1294 قبل الميلاد"
+    },
+    "reign_end": {
+      "en": "Around 1279 BCE",
+      "ar": "حوالي 1279 قبل الميلاد"
+    },
+    "reign_duration": {
+      "en": "Approximately 15 years",
+      "ar": "حوالي 15 عامًا"
+    },
+    "era": {
+      "en": "New Kingdom",
+      "ar": "الدولة الحديثة"
+    },
+    "dynasty": {
+      "en": "Nineteenth Dynasty",
+      "ar": "الأسرة التاسعة عشرة"
+    },
+    "capital": {
+      "en": "Memphis",
+      "ar": "منف"
+    },
+    "achievements": {
+      "en": [
+        "Built the Temple of Seti I at Abydos.",
+        "Restored religious monuments.",
+        "Led military campaigns in the Near East.",
+        "Strengthened Egypt's position in the region."
+      ],
+      "ar": [
+        "بنى معبد سيتي الأول في أبيدوس.",
+        "رمم الآثار الدينية.",
+        "قاد حملات عسكرية في الشرق الأدنى.",
+        "عزز مكانة مصر في المنطقة."
+      ]
+    }
+  },
+  {
+    "name": {
+      "en": "Ramesses II",
+      "ar": "رمسيس الثاني"
+    },
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ramses_II_-_The_mummy.jpg",
+    "description": {
+      "en": "One of ancient Egypt's best-known pharaohs, remembered for his long reign and major building projects.",
+      "ar": "واحد من أشهر فراعنة مصر القديمة، اشتهر بفترة حكمه الطويلة ومشروعاته المعمارية الضخمة."
+    },
+    "birth": {
+      "en": "Around 1303 BCE",
+      "ar": "حوالي 1303 قبل الميلاد"
+    },
+    "death": {
+      "en": "1213 BCE",
+      "ar": "1213 قبل الميلاد"
+    },
+    "reign_start": {
+      "en": "1279 BCE",
+      "ar": "1279 قبل الميلاد"
+    },
+    "reign_end": {
+      "en": "1213 BCE",
+      "ar": "1213 قبل الميلاد"
+    },
+    "reign_duration": {
+      "en": "Approximately 66 years",
+      "ar": "حوالي 66 عامًا"
+    },
+    "era": {
+      "en": "New Kingdom",
+      "ar": "الدولة الحديثة"
+    },
+    "dynasty": {
+      "en": "Nineteenth Dynasty",
+      "ar": "الأسرة التاسعة عشرة"
+    },
+    "capital": {
+      "en": "Pi-Ramesses",
+      "ar": "بر رمسيس"
+    },
+    "achievements": {
+      "en": [
+        "Built the temples of Abu Simbel.",
+        "Commissioned the Ramesseum.",
+        "Fought the Battle of Kadesh.",
+        "Signed a famous peace treaty with the Hittites.",
+        "Ruled Egypt for approximately 66 years."
+      ],
+      "ar": [
+        "بنى معبدي أبو سمبل.",
+        "أنشأ الرامسيوم.",
+        "خاض معركة قادش.",
+        "وقع معاهدة سلام شهيرة مع الحيثيين.",
+        "حكم مصر لمدة تقارب 66 عامًا."
+      ]
+    }
+  },
+  {
+    "name": {
+      "en": "Cleopatra VII",
+      "ar": "كليوباترا السابعة"
+    },
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_Cleopatra_VII_-_Altes_Museum%2C_Berlin_%2852671298770%29.jpg",
+    "description": {
+      "en": "The last active ruler of the Ptolemaic Kingdom of Egypt, known for her political alliances with Rome.",
+      "ar": "آخر حاكمة فعلية لمملكة البطالمة في مصر، اشتهرت بتحالفاتها السياسية مع روما."
+    },
+    "birth": {
+      "en": "69 BCE",
+      "ar": "69 قبل الميلاد"
+    },
+    "death": {
+      "en": "30 BCE",
+      "ar": "30 قبل الميلاد"
+    },
+    "reign_start": {
+      "en": "51 BCE",
+      "ar": "51 قبل الميلاد"
+    },
+    "reign_end": {
+      "en": "30 BCE",
+      "ar": "30 قبل الميلاد"
+    },
+    "reign_duration": {
+      "en": "Approximately 21 years",
+      "ar": "حوالي 21 عامًا"
+    },
+    "era": {
+      "en": "Ptolemaic Period",
+      "ar": "العصر البطلمي"
+    },
+    "dynasty": {
+      "en": "Ptolemaic Dynasty",
+      "ar": "الأسرة البطلمية"
+    },
+    "capital": {
+      "en": "Alexandria",
+      "ar": "الإسكندرية"
+    },
+    "achievements": {
+      "en": [
+        "Maintained Egypt's independence for much of her reign.",
+        "Formed political alliances with Julius Caesar and Mark Antony.",
+        "Strengthened Egypt's diplomatic relations.",
+        "Was the last active ruler of the Ptolemaic Kingdom."
+      ],
+      "ar": [
+        "حافظت على استقلال مصر خلال جزء كبير من فترة حكمها.",
+        "كونت تحالفات سياسية مع يوليوس قيصر ومارك أنطونيوس.",
+        "عززت العلاقات الدبلوماسية لمصر.",
+        "كانت آخر حاكمة فعلية لمملكة البطالمة."
+      ]
+    }
+  }
+]

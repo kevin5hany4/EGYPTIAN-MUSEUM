@@ -1,0 +1,248 @@
+[
+  {
+    "id": "pottery",
+    "icon": "🏺",
+    "name": {
+      "ar": "صناعة الفخار",
+      "en": "Pottery Making"
+    },
+    "description": {
+      "ar": "تعرف على واحدة من أقدم الحرف المصرية وكيفية تشكيل الطين.",
+      "en": "Discover one of Egypt's oldest crafts and learn about shaping clay."
+    },
+    "video": "https://www.youtube.com/results?search_query=تعليم+صناعة+الفخار+للمبتدئين",
+    "history": {
+      "ar": "عرف المصريون القدماء صناعة الفخار واستخدموا الأواني الفخارية في الحياة اليومية وحفظ الطعام والمياه.",
+      "en": "Ancient Egyptians made pottery for everyday use and for storing food and water."
+    },
+    "materials": {
+      "ar": ["صلصال يجف في الهواء", "سطح عمل نظيف", "قليل من الماء", "ألوان آمنة للتزيين"],
+      "en": ["Air-dry clay", "A clean work surface", "A little water", "Safe decorating paints"]
+    },
+    "steps": {
+      "ar": [
+        "جهز قطعة من الصلصال الذي يجف في الهواء.",
+        "شكّلها بيديك لتكوين وعاء صغير.",
+        "نعّم السطح باستخدام كمية بسيطة من الماء.",
+        "اترك القطعة حتى تجف حسب تعليمات المنتج.",
+        "زيّنها بالألوان بعد جفافها."
+      ],
+      "en": [
+        "Prepare a piece of air-dry clay.",
+        "Shape it with your hands into a small bowl.",
+        "Smooth the surface using a little water.",
+        "Let it dry according to the product instructions.",
+        "Decorate it after it has dried."
+      ]
+    },
+    "activity": {
+      "ar": "اصنع وعاءً صغيرًا من الصلصال الذي يجف في الهواء، ثم ارسم عليه زخرفة مستوحاة من مصر القديمة.",
+      "en": "Make a small air-dry clay bowl and decorate it with an ancient Egyptian-inspired pattern."
+    }
+  },
+  {
+    "id": "weaving",
+    "icon": "🧵",
+    "name": {
+      "ar": "النسيج اليدوي",
+      "en": "Hand Weaving"
+    },
+    "description": {
+      "ar": "اكتشف كيف تتحول الخيوط إلى أقمشة باستخدام النسيج اليدوي.",
+      "en": "Learn how threads are turned into fabric through hand weaving."
+    },
+    "video": "https://www.youtube.com/results?search_query=تعليم+النسيج+اليدوي+للمبتدئين",
+    "history": {
+      "ar": "استخدم المصريون القدماء الكتان في صناعة الملابس والأقمشة، وكان النسيج من الحرف المهمة في حياتهم.",
+      "en": "Ancient Egyptians used linen to make clothing and textiles. Weaving was an important craft in their lives."
+    },
+    "materials": {
+      "ar": ["خيوط صوف أو قطن", "قطعة كرتون", "مقص يستخدم بإشراف شخص بالغ", "مسطرة"],
+      "en": ["Wool or cotton yarn", "A piece of cardboard", "Scissors with adult supervision", "A ruler"]
+    },
+    "steps": {
+      "ar": [
+        "جهز قطعة كرتون مستطيلة.",
+        "اصنع شقوقًا صغيرة أعلى وأسفل الكرتون بمساعدة شخص بالغ.",
+        "مرر الخيوط رأسيًا بين الشقوق.",
+        "مرر خيطًا أفقيًا بالتبادل فوق الخيوط الرأسية وتحتها.",
+        "كرر العملية حتى تتكون قطعة نسيج صغيرة."
+      ],
+      "en": [
+        "Prepare a rectangular piece of cardboard.",
+        "Make small cuts at the top and bottom with adult help.",
+        "Pass yarn vertically through the cuts.",
+        "Weave another thread horizontally, going over and under the vertical threads.",
+        "Repeat until you create a small woven piece."
+      ]
+    },
+    "activity": {
+      "ar": "اصنع قطعة نسيج صغيرة باستخدام خيوط ملونة، ثم استخدمها كعلامة كتاب.",
+      "en": "Create a small woven piece using colorful yarn and use it as a bookmark."
+    }
+  },
+  {
+    "id": "papyrus",
+    "icon": "📜",
+    "name": {
+      "ar": "صناعة ورق البردي",
+      "en": "Papyrus Making"
+    },
+    "description": {
+      "ar": "تعرف على نبات البردي واستخدامه قديمًا في صناعة أوراق الكتابة.",
+      "en": "Discover the papyrus plant and how it was used to make writing sheets."
+    },
+    "video": "https://www.youtube.com/results?search_query=شرح+صناعة+ورق+البردي+المصري",
+    "history": {
+      "ar": "استخدم المصريون القدماء نبات البردي في صناعة مادة للكتابة، وساعدهم ذلك على تسجيل النصوص والمعرفة.",
+      "en": "Ancient Egyptians used the papyrus plant to make a writing material that helped preserve texts and knowledge."
+    },
+    "materials": {
+      "ar": ["شرائط ورق بني", "قليل من الغراء المدرسي", "فرشاة", "ورقة مسطحة"],
+      "en": ["Strips of brown paper", "A little school glue", "A brush", "A flat sheet"]
+    },
+    "steps": {
+      "ar": [
+        "قص الورق البني إلى شرائط متساوية.",
+        "رتب مجموعة من الشرائط بجانب بعضها.",
+        "ضع طبقة خفيفة من الغراء المدرسي.",
+        "ضع مجموعة أخرى من الشرائط فوقها بشكل متقاطع.",
+        "اترك العمل حتى يجف تمامًا."
+      ],
+      "en": [
+        "Cut the brown paper into equal strips.",
+        "Arrange a group of strips side by side.",
+        "Apply a thin layer of school glue.",
+        "Place another group of strips across the first layer.",
+        "Let the work dry completely."
+      ]
+    },
+    "activity": {
+      "ar": "اصنع ورقة فنية تشبه البردي باستخدام الورق البني، ثم اكتب عليها اسمك بالهيروغليفية باستخدام رموز تعليمية.",
+      "en": "Create a papyrus-inspired sheet using brown paper, then write your name using educational hieroglyphic symbols."
+    }
+  },
+  {
+    "id": "copper",
+    "icon": "🔶",
+    "name": {
+      "ar": "النقش على النحاس",
+      "en": "Copper Engraving"
+    },
+    "description": {
+      "ar": "تعرف على فن الزخرفة والنقش على الأسطح المعدنية.",
+      "en": "Explore the art of decorating and engraving metal surfaces."
+    },
+    "video": "https://www.youtube.com/results?search_query=فن+النقش+على+النحاس+في+مصر",
+    "history": {
+      "ar": "اشتهرت الحرف المعدنية في مصر بصناعة الأدوات والأواني والزخارف، وتطورت أساليب تشكيل المعادن عبر العصور.",
+      "en": "Metalworking in Egypt produced tools, vessels, and decorations, with techniques developing over many centuries."
+    },
+    "materials": {
+      "ar": ["ورق فويل سميك مخصص للأعمال الفنية", "قلم غير حاد", "ورقة عليها تصميم", "قطعة كرتون"],
+      "en": ["Craft foil", "A blunt-ended stylus", "A printed design", "A piece of cardboard"]
+    },
+    "steps": {
+      "ar": [
+        "اختر تصميمًا بسيطًا مثل زهرة أو شكل هندسي.",
+        "ضع ورق الفويل فوق قطعة الكرتون.",
+        "ضع التصميم أسفل الفويل.",
+        "تتبع الخطوط بقلم غير حاد وبضغط خفيف.",
+        "اعرض الزخرفة بعد الانتهاء."
+      ],
+      "en": [
+        "Choose a simple design such as a flower or geometric shape.",
+        "Place the craft foil over the cardboard.",
+        "Put the design underneath the foil.",
+        "Trace the lines gently with a blunt-ended stylus.",
+        "Display your finished decoration."
+      ]
+    },
+    "activity": {
+      "ar": "صمم لوحة زخرفية مستوحاة من النقوش المصرية باستخدام ورق الفويل والقلم غير الحاد فقط.",
+      "en": "Create a decorative panel inspired by Egyptian patterns using craft foil and a blunt stylus only."
+    }
+  },
+  {
+    "id": "khayamiya",
+    "icon": "🪡",
+    "name": {
+      "ar": "الخيامية",
+      "en": "Khayamiya"
+    },
+    "description": {
+      "ar": "تعرف على فن تجميع الأقمشة الملونة لصناعة لوحات وزخارف جميلة.",
+      "en": "Learn how colorful fabric pieces are combined to create decorative designs."
+    },
+    "video": "https://www.youtube.com/results?search_query=تعليم+فن+الخيامية+المصرية",
+    "history": {
+      "ar": "الخيامية حرفة مصرية تقليدية تعتمد على تركيب قطع القماش الملونة لتكوين أشكال وزخارف.",
+      "en": "Khayamiya is a traditional Egyptian craft that uses colorful fabric pieces to create patterns and decorations."
+    },
+    "materials": {
+      "ar": ["ورق ملون أو قماش", "ورقة كرتون", "غراء مدرسي", "قلم رصاص"],
+      "en": ["Colored paper or fabric", "Cardboard", "School glue", "A pencil"]
+    },
+    "steps": {
+      "ar": [
+        "اختر شكلًا هندسيًا أو زخرفة بسيطة.",
+        "ارسم التصميم على الكرتون.",
+        "قص الورق الملون إلى قطع مناسبة.",
+        "رتب القطع داخل التصميم.",
+        "ثبتها بالغراء واتركها حتى تجف."
+      ],
+      "en": [
+        "Choose a geometric shape or a simple pattern.",
+        "Draw the design on cardboard.",
+        "Cut the colored paper into suitable pieces.",
+        "Arrange the pieces inside the design.",
+        "Glue them in place and let them dry."
+      ]
+    },
+    "activity": {
+      "ar": "اصنع لوحة خيامية ورقية باستخدام ثلاثة ألوان على الأقل، مع تصميم مستوحى من الزخارف المصرية.",
+      "en": "Create a paper Khayamiya panel using at least three colors and an Egyptian-inspired pattern."
+    }
+  },
+  {
+    "id": "wood-inlay",
+    "icon": "🪵",
+    "name": {
+      "ar": "التطعيم بالخشب",
+      "en": "Wood Inlay"
+    },
+    "description": {
+      "ar": "تعرف على فن تزيين الأسطح بتجميع أشكال وألوان مختلفة.",
+      "en": "Discover how surfaces are decorated by combining different shapes and colors."
+    },
+    "video": "https://www.youtube.com/results?search_query=فن+التطعيم+بالصدف+والخشب+للمبتدئين",
+    "history": {
+      "ar": "استخدم الحرفيون في مصر أساليب متنوعة لتزيين الأثاث والصناديق، ومنها التطعيم بمواد وألوان مختلفة.",
+      "en": "Egyptian artisans used different techniques to decorate furniture and boxes, including inlay with contrasting materials and colors."
+    },
+    "materials": {
+      "ar": ["كرتون سميك", "ورق ملون", "غراء مدرسي", "قلم رصاص", "مسطرة"],
+      "en": ["Thick cardboard", "Colored paper", "School glue", "A pencil", "A ruler"]
+    },
+    "steps": {
+      "ar": [
+        "ارسم شكلًا بسيطًا على الكرتون.",
+        "حدد أجزاء التصميم بأشكال هندسية.",
+        "قص الأشكال من الورق الملون.",
+        "رتب الأشكال داخل التصميم.",
+        "ثبتها بالغراء لتكوين لوحة تشبه التطعيم."
+      ],
+      "en": [
+        "Draw a simple design on the cardboard.",
+        "Divide the design into geometric sections.",
+        "Cut shapes from colored paper.",
+        "Arrange the shapes inside the design.",
+        "Glue them in place to create an inlay-inspired panel."
+      ]
+    },
+    "activity": {
+      "ar": "صمم لوحة صغيرة تشبه التطعيم بالخشب باستخدام الكرتون والورق الملون بدلًا من أدوات قطع الخشب.",
+      "en": "Create a small inlay-inspired panel using cardboard and colored paper instead of wood-cutting tools."
+    }
+  }
+]
