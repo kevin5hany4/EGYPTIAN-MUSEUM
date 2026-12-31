@@ -1,0 +1,782 @@
+[
+  {
+    "id": 1,
+    "name": {
+      "en": "Four Model Vases of Yuya",
+      "ar": "أوانٍ نموذجية ليويا"
+    },
+    "description": {
+      "en": "Decorated model vessels found in the tomb of Yuya and Thuya.",
+      "ar": "أوانٍ نموذجية مزخرفة عُثر عليها في مقبرة يويا وتويا."
+    },
+    "location": {
+      "en": "Egyptian Museum, Cairo",
+      "ar": "المتحف المصري، القاهرة"
+    },
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Four%20model%20vases%20with%20animal%20lids%20inscribed%20for%20Yuya%20KV46.jpg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Four_model_vases_with_animal_lids_inscribed_for_Yuya_KV46.jpg",
+    "details": {
+      "en": "Decorated model vessels found in the tomb of Yuya and Thuya. The vessels are part of the burial objects associated with Yuya and Thuya. Their forms and decoration help visitors explore objects placed in elite tombs.",
+      "ar": "أوانٍ نموذجية مزخرفة عُثر عليها في مقبرة يويا وتويا. تُعد هذه الأواني من مقتنيات الدفن المرتبطة بيويا وتويا. وتساعد أشكالها وزخارفها في التعرف على الأدوات التي وُضعت داخل مقابر كبار الشخصيات."
+    },
+    "imageAlt": {
+      "en": "Four Model Vases of Yuya",
+      "ar": "أوانٍ نموذجية ليويا"
+    }
+  },
+  {
+    "id": 2,
+    "name": {
+      "en": "Statue of Kaaper",
+      "ar": "تمثال كاعبر"
+    },
+    "description": {
+      "en": "A wooden statue of an Old Kingdom official, known for its lifelike appearance.",
+      "ar": "تمثال خشبي لأحد كبار موظفي الدولة القديمة، ويشتهر بواقعية ملامحه."
+    },
+    "location": {
+      "en": "Egyptian Museum, Cairo",
+      "ar": "المتحف المصري، القاهرة"
+    },
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kaaper%20statue%20Egyptian%20Museum%20%28Cairo%29.png",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kaaper_statue_Egyptian_Museum_(Cairo).png",
+    "details": {
+      "en": "A wooden statue of an Old Kingdom official, known for its lifelike appearance. The figure is notable for its naturalistic treatment. It offers an example of wooden sculpture from the Old Kingdom.",
+      "ar": "تمثال خشبي لأحد كبار موظفي الدولة القديمة، ويشتهر بواقعية ملامحه. يتميز التمثال بمعالجة واقعية للملامح، ويقدم مثالًا على النحت الخشبي في عصر الدولة القديمة."
+    },
+    "imageAlt": {
+      "en": "Statue of Kaaper",
+      "ar": "تمثال كاعبر"
+    }
+  },
+  {
+    "id": 3,
+    "name": {
+      "en": "Meketre's Fishing Models",
+      "ar": "نماذج الصيد لمكت رع"
+    },
+    "description": {
+      "en": "Miniature models showing fishing activities along the Nile.",
+      "ar": "نماذج مصغرة تصوّر أنشطة الصيد على نهر النيل."
+    },
+    "location": {
+      "en": "Egyptian Museum, Cairo",
+      "ar": "المتحف المصري، القاهرة"
+    },
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Meketre%E2%80%99s%20Net%20Fishing%20models.jpg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meketre%E2%80%99s_Net_Fishing_models.jpg",
+    "details": {
+      "en": "Miniature models showing fishing activities along the Nile. The miniature scene records an activity connected with the Nile. Models like these help explain how daily work was represented in tomb equipment.",
+      "ar": "نماذج مصغرة تصوّر أنشطة الصيد على نهر النيل. يعرض النموذج المصغر نشاطًا مرتبطًا بنهر النيل. وتساعد هذه النماذج في فهم كيفية تصوير الأعمال اليومية داخل المقابر."
+    },
+    "imageAlt": {
+      "en": "Meketre's Fishing Models",
+      "ar": "نماذج الصيد لمكت رع"
+    }
+  },
+  {
+    "id": 4,
+    "name": {
+      "en": "Meketre's Cattle Models",
+      "ar": "نماذج الماشية لمكت رع"
+    },
+    "description": {
+      "en": "Wooden models of cattle and daily life from Meketre's tomb.",
+      "ar": "نماذج خشبية للماشية والحياة اليومية من مقبرة مكت رع."
+    },
+    "location": {
+      "en": "Egyptian Museum, Cairo",
+      "ar": "المتحف المصري، القاهرة"
+    },
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Meketre%E2%80%99s%20wooden%20cattle%20models.jpg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meketre%E2%80%99s_wooden_cattle_models.jpg",
+    "details": {
+      "en": "Wooden models of cattle and daily life from Meketre's tomb. The wooden figures represent cattle and activities from everyday life. They are examples of models placed in tombs.",
+      "ar": "نماذج خشبية للماشية والحياة اليومية من مقبرة مكت رع. تمثل الأشكال الخشبية الماشية وبعض مظاهر الحياة اليومية، وهي نماذج وُضعت ضمن تجهيزات المقابر."
+    },
+    "imageAlt": {
+      "en": "Meketre's Cattle Models",
+      "ar": "نماذج الماشية لمكت رع"
+    }
+  },
+  {
+    "id": 5,
+    "name": {
+      "en": "Stela of Ramesses I and Seth",
+      "ar": "لوحة رمسيس الأول وست"
+    },
+    "description": {
+      "en": "A carved stela showing Ramesses I in a religious scene with Seth.",
+      "ar": "لوحة منقوشة تُظهر رمسيس الأول في مشهد ديني مع الإله ست."
+    },
+    "location": {
+      "en": "Egyptian Museum, Cairo",
+      "ar": "المتحف المصري، القاهرة"
+    },
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Stela%20of%20Ramesses%20I%20with%20Seth.jpg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stela_of_Ramesses_I_with_Seth.jpg",
+    "details": {
+      "en": "A carved stela showing Ramesses I in a religious scene with Seth. The stela combines royal and religious imagery. Its inscription and carved scene are examples of how rulers were represented in monuments.",
+      "ar": "لوحة منقوشة تُظهر رمسيس الأول في مشهد ديني مع الإله ست. تجمع اللوحة بين صورة الملك والمشهد الديني. وتُعد النقوش والكتابات عليها مثالًا على تصوير الحكام في الآثار."
+    },
+    "imageAlt": {
+      "en": "Stela of Ramesses I and Seth",
+      "ar": "لوحة رمسيس الأول وست"
+    }
+  },
+  {
+    "id": 6,
+    "name": {
+      "en": "Tutankhamun's Stool",
+      "ar": "مقعد توت عنخ آمون"
+    },
+    "description": {
+      "en": "A wooden stool from the funerary treasures of Tutankhamun.",
+      "ar": "مقعد خشبي من مقتنيات توت عنخ آمون الجنائزية."
+    },
+    "location": {
+      "en": "Egyptian Museum, Cairo",
+      "ar": "المتحف المصري، القاهرة"
+    },
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tutankhamun%E2%80%99s%20stool%202020.jpg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tutankhamun%E2%80%99s_stool_2020.jpg",
+    "details": {
+      "en": "A wooden stool from the funerary treasures of Tutankhamun. This piece belongs to the group of objects found in Tutankhamun’s tomb. It gives a glimpse of furniture and crafted objects from the royal collection.",
+      "ar": "مقعد خشبي من مقتنيات توت عنخ آمون الجنائزية. ينتمي هذا المقعد إلى مجموعة المقتنيات المرتبطة بمقبرة توت عنخ آمون، ويعطي فكرة عن الأثاث والأدوات الملكية."
+    },
+    "imageAlt": {
+      "en": "Tutankhamun's Stool",
+      "ar": "مقعد توت عنخ آمون"
+    }
+  },
+  {
+    "id": 7,
+    "name": {
+      "en": "Tutankhamun's Wooden Chest",
+      "ar": "صندوق توت عنخ آمون"
+    },
+    "description": {
+      "en": "A decorated chest made of wood and ivory.",
+      "ar": "صندوق مزخرف مصنوع من الخشب والعاج."
+    },
+    "location": {
+      "en": "Egyptian Museum, Cairo",
+      "ar": "المتحف المصري، القاهرة"
+    },
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tutankhamun%E2%80%99s%20wood%2C%20ivory%20and%20box%20chest.jpg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tutankhamun%E2%80%99s_wood,_ivory_and_box_chest.jpg",
+    "details": {
+      "en": "A decorated chest made of wood and ivory. The chest is made from wood and ivory and belongs to the furnishings associated with Tutankhamun. Its decoration shows the craftsmanship used for royal objects.",
+      "ar": "صندوق مزخرف مصنوع من الخشب والعاج. صُنع الصندوق من الخشب والعاج، وينتمي إلى أثاث توت عنخ آمون. وتوضح زخارفه مهارة الصناع في تنفيذ المقتنيات الملكية."
+    },
+    "imageAlt": {
+      "en": "Tutankhamun's Wooden Chest",
+      "ar": "صندوق توت عنخ آمون"
+    }
+  },
+  {
+    "id": 8,
+    "name": {
+      "en": "Anubis Jackal Figure",
+      "ar": "تمثال أنوبيس"
+    },
+    "description": {
+      "en": "A jackal figure of Anubis discovered in Tutankhamun's tomb.",
+      "ar": "تمثال للإله أنوبيس في هيئة ابن آوى، عُثر عليه في مقبرة توت عنخ آمون."
+    },
+    "location": {
+      "en": "Egyptian Museum, Cairo",
+      "ar": "المتحف المصري، القاهرة"
+    },
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%89gypte%2C%20Le%20Caire%2C%20Mus%C3%A9e%20des%20Antiquit%C3%A9s%20%C3%89gyptiennes%2C%20Anubis%20le%20dieu-chacal%20trouv%C3%A9%20dans%20la%20tombe%20de%20Touth%C3%A2nkhamon%20%2849593414686%29.jpg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%89gypte,_Le_Caire,_Mus%C3%A9e_des_Antiquit%C3%A9s_%C3%89gyptiennes,_Anubis_le_dieu-chacal_trouv%C3%A9_dans_la_tombe_de_Touth%C3%A2nkhamon_(49593414686).jpg",
+    "details": {
+      "en": "A jackal figure of Anubis discovered in Tutankhamun's tomb. The jackal form is associated with Anubis, a deity connected with funerary beliefs. The figure was found among the objects in Tutankhamun’s tomb.",
+      "ar": "تمثال للإله أنوبيس في هيئة ابن آوى، عُثر عليه في مقبرة توت عنخ آمون. يرتبط شكل ابن آوى بالإله أنوبيس، المرتبط بالمعتقدات الجنائزية. وقد عُثر على التمثال ضمن مقتنيات مقبرة توت عنخ آمون."
+    },
+    "imageAlt": {
+      "en": "Anubis Jackal Figure",
+      "ar": "تمثال أنوبيس"
+    }
+  },
+  {
+    "id": 9,
+    "name": {
+      "en": "Funerary Boat",
+      "ar": "مركب جنائزي"
+    },
+    "description": {
+      "en": "A model boat connected with ancient Egyptian burial customs.",
+      "ar": "نموذج مركب يرتبط بالطقوس الجنائزية في مصر القديمة."
+    },
+    "location": {
+      "en": "Egyptian Museum, Cairo",
+      "ar": "المتحف المصري، القاهرة"
+    },
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%89gypte%2C%20Le%20Caire%2C%20Mus%C3%A9e%20des%20Antiquit%C3%A9s%20%C3%89gyptiennes%2C%20Barque%20fun%C3%A9raire%20%2849592911078%29.jpg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%89gypte,_Le_Caire,_Mus%C3%A9e_des_Antiquit%C3%A9s_%C3%89gyptiennes,_Barque_fun%C3%A9raire_(49592911078).jpg",
+    "details": {
+      "en": "A model boat connected with ancient Egyptian burial customs. The boat is a model connected with funerary customs. Models of boats were used to represent travel and activities in the afterlife.",
+      "ar": "نموذج مركب يرتبط بالطقوس الجنائزية في مصر القديمة. يرتبط هذا المركب بالنماذج الجنائزية. وكانت نماذج المراكب تستخدم للتعبير عن الرحلة والأنشطة في العالم الآخر."
+    },
+    "imageAlt": {
+      "en": "Funerary Boat",
+      "ar": "مركب جنائزي"
+    }
+  },
+  {
+    "id": 10,
+    "name": {
+      "en": "Princess's Chair",
+      "ar": "كرسي أميرة"
+    },
+    "description": {
+      "en": "An ancient chair preserved in the Egyptian Museum collection.",
+      "ar": "كرسي أثري محفوظ ضمن مقتنيات المتحف المصري."
+    },
+    "location": {
+      "en": "Egyptian Museum, Cairo",
+      "ar": "المتحف المصري، القاهرة"
+    },
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%89gypte%2C%20Le%20Caire%2C%20Mus%C3%A9e%20des%20Antiquit%C3%A9s%20%C3%89gyptiennes%2C%20Chaise%20d%27une%20princesse%20%2849593655762%29.jpg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%89gypte,_Le_Caire,_Mus%C3%A9e_des_Antiquit%C3%A9s_%C3%89gyptiennes,_Chaise_d'une_princesse_(49593655762).jpg",
+    "details": {
+      "en": "An ancient chair preserved in the Egyptian Museum collection. The chair is part of the museum’s collection of ancient furniture. It helps illustrate the design and furnishing of elite households.",
+      "ar": "كرسي أثري محفوظ ضمن مقتنيات المتحف المصري. ينتمي الكرسي إلى مجموعة الأثاث الأثري بالمتحف، ويساعد في التعرف على تصميم الأثاث المستخدم لدى الطبقات الثرية."
+    },
+    "imageAlt": {
+      "en": "Princess's Chair",
+      "ar": "كرسي أميرة"
+    }
+  },
+  {
+    "id": 11,
+    "name": {
+      "en": "Colossal Statue of Ramesses II",
+      "ar": "تمثال رمسيس الثاني الضخم"
+    },
+    "description": {
+      "en": "A colossal statue of Ramesses II, later reused in the reign of Merenptah.",
+      "ar": "تمثال ضخم لرمسيس الثاني أُعيد استخدامه لاحقًا في عهد مرنبتاح."
+    },
+    "location": {
+      "en": "Egyptian Museum, Cairo",
+      "ar": "المتحف المصري، القاهرة"
+    },
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%89gypte%2C%20Le%20Caire%2C%20Mus%C3%A9e%20des%20Antiquit%C3%A9s%20%C3%89gyptiennes%2C%20Colosse%20de%20Rams%C3%A8s%20II%2C%20r%C3%A9utilis%C3%A9%20par%20son%20fils%20et%20successeur%20Merenptah%20%2849593655687%29.jpg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%89gypte,_Le_Caire,_Mus%C3%A9e_des_Antiquit%C3%A9s_%C3%89gyptiennes,_Colosse_de_Rams%C3%A8s_II,_r%C3%A9utilis%C3%A9_par_son_fils_et_successeur_Merenptah_(49593655687).jpg",
+    "details": {
+      "en": "A colossal statue of Ramesses II, later reused in the reign of Merenptah. This monumental statue represents Ramesses II. The museum photograph documents the colossal sculpture and its later reuse under Merenptah.",
+      "ar": "تمثال ضخم لرمسيس الثاني أُعيد استخدامه لاحقًا في عهد مرنبتاح. يمثل التمثال الضخم الملك رمسيس الثاني. وتوثق صورة المتحف التمثال واستخدامه لاحقًا في عهد مرنبتاح."
+    },
+    "imageAlt": {
+      "en": "Colossal Statue of Ramesses II",
+      "ar": "تمثال رمسيس الثاني الضخم"
+    }
+  },
+  {
+    "id": 12,
+    "name": {
+      "en": "Statue of Bastet",
+      "ar": "تمثال باستت"
+    },
+    "description": {
+      "en": "A representation of Bastet, the goddess often depicted as a cat.",
+      "ar": "تمثيل للإلهة باستت التي صُوّرت كثيرًا في هيئة قطة."
+    },
+    "location": {
+      "en": "Egyptian Museum, Cairo",
+      "ar": "المتحف المصري، القاهرة"
+    },
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%89gypte%2C%20Le%20Caire%2C%20Mus%C3%A9e%20des%20Antiquit%C3%A9s%20%C3%89gyptiennes%2C%20D%C3%A9esse%20Bastet%20%2849593413171%29.jpg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%89gypte,_Le_Caire,_Mus%C3%A9e_des_Antiquit%C3%A9s_%C3%89gyptiennes,_D%C3%A9esse_Bastet_(49593413171).jpg",
+    "details": {
+      "en": "A representation of Bastet, the goddess often depicted as a cat. Bastet was a goddess commonly represented as a cat. This statue is an example of religious sculpture from ancient Egypt.",
+      "ar": "تمثيل للإلهة باستت التي صُوّرت كثيرًا في هيئة قطة. كانت الإلهة باستت تُصوّر كثيرًا في هيئة قطة. ويُعد هذا التمثال مثالًا على النحت الديني في مصر القديمة."
+    },
+    "imageAlt": {
+      "en": "Statue of Bastet",
+      "ar": "تمثال باستت"
+    }
+  },
+  {
+    "id": 13,
+    "name": {
+      "en": "Relief Detail of Isis",
+      "ar": "نقش للإلهة إيزيس"
+    },
+    "description": {
+      "en": "A carved detail depicting the goddess Isis.",
+      "ar": "تفصيل من نقش يصوّر الإلهة إيزيس."
+    },
+    "location": {
+      "en": "Egyptian Museum, Cairo",
+      "ar": "المتحف المصري، القاهرة"
+    },
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%89gypte%2C%20Le%20Caire%2C%20Mus%C3%A9e%20des%20Antiquit%C3%A9s%20%C3%89gyptiennes%2C%20d%C3%A9tail%20d%27Isis%20%2849593412956%29.jpg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%89gypte,_Le_Caire,_Mus%C3%A9e_des_Antiquit%C3%A9s_%C3%89gyptiennes,_d%C3%A9tail_d'Isis_(49593412956).jpg",
+    "details": {
+      "en": "A carved detail depicting the goddess Isis. The relief detail depicts Isis, an important goddess in Egyptian religion. Carved scenes like this formed part of decorated funerary objects.",
+      "ar": "تفصيل من نقش يصوّر الإلهة إيزيس. يُظهر النقش الإلهة إيزيس، وهي من الآلهة المهمة في الديانة المصرية القديمة. وكانت مثل هذه المشاهد جزءًا من زخارف الآثار الجنائزية."
+    },
+    "imageAlt": {
+      "en": "Relief Detail of Isis",
+      "ar": "نقش للإلهة إيزيس"
+    }
+  },
+  {
+    "id": 14,
+    "name": {
+      "en": "Relief Detail of Osiris",
+      "ar": "نقش للإله أوزوريس"
+    },
+    "description": {
+      "en": "A carved detail representing Osiris, associated with the afterlife.",
+      "ar": "تفصيل من نقش يمثّل أوزوريس المرتبط بالعالم الآخر."
+    },
+    "location": {
+      "en": "Egyptian Museum, Cairo",
+      "ar": "المتحف المصري، القاهرة"
+    },
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%89gypte%2C%20Le%20Caire%2C%20Mus%C3%A9e%20des%20Antiquit%C3%A9s%20%C3%89gyptiennes%2C%20d%C3%A9tail%20d%27Osiris%20%2849593654917%29.jpg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%89gypte,_Le_Caire,_Mus%C3%A9e_des_Antiquit%C3%A9s_%C3%89gyptiennes,_d%C3%A9tail_d'Osiris_(49593654917).jpg",
+    "details": {
+      "en": "A carved detail representing Osiris, associated with the afterlife. The relief detail depicts Osiris, a deity strongly associated with the afterlife. It belongs to the visual language of Egyptian funerary art.",
+      "ar": "تفصيل من نقش يمثّل أوزوريس المرتبط بالعالم الآخر. يُظهر النقش الإله أوزوريس المرتبط بالعالم الآخر. وينتمي إلى الرموز الفنية المستخدمة في الفن الجنائزي المصري."
+    },
+    "imageAlt": {
+      "en": "Relief Detail of Osiris",
+      "ar": "نقش للإله أوزوريس"
+    }
+  },
+  {
+    "id": 15,
+    "name": {
+      "en": "Horus Before Osiris Relief",
+      "ar": "نقش حورس أمام أوزوريس"
+    },
+    "description": {
+      "en": "A sarcophagus relief showing Horus before Osiris.",
+      "ar": "نقش على تابوت يصوّر حورس أمام أوزوريس."
+    },
+    "location": {
+      "en": "Egyptian Museum, Cairo",
+      "ar": "المتحف المصري، القاهرة"
+    },
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%89gypte%2C%20Le%20Caire%2C%20Mus%C3%A9e%20des%20Antiquit%C3%A9s%20%C3%89gyptiennes%2C%20d%C3%A9tail%20d%27un%20bas-relief%20d%27un%20sarcophage%20Horus%20devant%20Osiris%20%2849593654807%29.jpg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%89gypte,_Le_Caire,_Mus%C3%A9e_des_Antiquit%C3%A9s_%C3%89gyptiennes,_d%C3%A9tail_d'un_bas-relief_d'un_sarcophage_Horus_devant_Osiris_(49593654807).jpg",
+    "details": {
+      "en": "A sarcophagus relief showing Horus before Osiris. The carved scene shows Horus before Osiris. It is a detail from a sarcophagus relief and reflects themes from Egyptian funerary belief.",
+      "ar": "نقش على تابوت يصوّر حورس أمام أوزوريس. يُظهر المشهد المنقوش حورس أمام أوزوريس. وهو جزء من نقش على تابوت ويعكس موضوعات من المعتقدات الجنائزية المصرية."
+    },
+    "imageAlt": {
+      "en": "Horus Before Osiris Relief",
+      "ar": "نقش حورس أمام أوزوريس"
+    }
+  },
+  {
+    "id": 16,
+    "name": {
+      "en": "Relief Detail of Nephthys",
+      "ar": "نقش للإلهة نفتيس"
+    },
+    "description": {
+      "en": "A carved detail depicting the goddess Nephthys.",
+      "ar": "تفصيل من نقش يصوّر الإلهة نفتيس."
+    },
+    "location": {
+      "en": "Egyptian Museum, Cairo",
+      "ar": "المتحف المصري، القاهرة"
+    },
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%89gypte%2C%20Le%20Caire%2C%20Mus%C3%A9e%20des%20Antiquit%C3%A9s%20%C3%89gyptiennes%2C%20d%C3%A9tail%20de%20Nephtys%20%2849593412351%29.jpg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%89gypte,_Le_Caire,_Mus%C3%A9e_des_Antiquit%C3%A9s_%C3%89gyptiennes,_d%C3%A9tail_de_Nephtys_(49593412351).jpg",
+    "details": {
+      "en": "A carved detail depicting the goddess Nephthys. The relief detail depicts Nephthys, a goddess who appears in funerary contexts. Such figures were included in scenes intended to protect the deceased.",
+      "ar": "تفصيل من نقش يصوّر الإلهة نفتيس. يُظهر النقش الإلهة نفتيس التي تظهر في السياقات الجنائزية. وكانت صور الآلهة تُستخدم ضمن مشاهد لحماية المتوفى."
+    },
+    "imageAlt": {
+      "en": "Relief Detail of Nephthys",
+      "ar": "نقش للإلهة نفتيس"
+    }
+  },
+  {
+    "id": 17,
+    "name": {
+      "en": "Guardian from Tutankhamun's Tomb",
+      "ar": "تمثال الحارس من مقبرة توت عنخ آمون"
+    },
+    "description": {
+      "en": "A guardian figure discovered in Tutankhamun's tomb.",
+      "ar": "تمثال لحارس عُثر عليه في مقبرة توت عنخ آمون."
+    },
+    "location": {
+      "en": "Egyptian Museum, Cairo",
+      "ar": "المتحف المصري، القاهرة"
+    },
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%89gypte%2C%20Le%20Caire%2C%20Mus%C3%A9e%20des%20Antiquit%C3%A9s%20%C3%89gyptiennes%2C%20Gardien%20trouv%C3%A9%20dans%20la%20tombe%20de%20Tout%C3%A2nkhamon%20%2849593653802%29.jpg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%89gypte,_Le_Caire,_Mus%C3%A9e_des_Antiquit%C3%A9s_%C3%89gyptiennes,_Gardien_trouv%C3%A9_dans_la_tombe_de_Tout%C3%A2nkhamon_(49593653802).jpg",
+    "details": {
+      "en": "A guardian figure discovered in Tutankhamun's tomb. The guardian figure was discovered in Tutankhamun’s tomb. It formed part of the objects placed in the burial complex.",
+      "ar": "تمثال لحارس عُثر عليه في مقبرة توت عنخ آمون. عُثر على تمثال الحارس في مقبرة توت عنخ آمون، وكان ضمن المقتنيات الموضوعة في المقبرة."
+    },
+    "imageAlt": {
+      "en": "Guardian from Tutankhamun's Tomb",
+      "ar": "تمثال الحارس من مقبرة توت عنخ آمون"
+    }
+  },
+  {
+    "id": 18,
+    "name": {
+      "en": "Amenhotep III and Tiye Statue Group",
+      "ar": "تمثال أمنحتب الثالث والملكة تي"
+    },
+    "description": {
+      "en": "A monumental group statue of Amenhotep III and Queen Tiye.",
+      "ar": "مجموعة تماثيل ضخمة لأمنحتب الثالث والملكة تي."
+    },
+    "location": {
+      "en": "Egyptian Museum, Cairo",
+      "ar": "المتحف المصري، القاهرة"
+    },
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%89gypte%2C%20Le%20Caire%2C%20Mus%C3%A9e%20des%20Antiquit%C3%A9s%20%C3%89gyptiennes%2C%20Gigantesque%20groupe%20statuaire%20d%27Amenhotep%20III%20et%20de%20son%20%C3%A9pouse%20Tiyi%20%2849592908263%29.jpg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%89gypte,_Le_Caire,_Mus%C3%A9e_des_Antiquit%C3%A9s_%C3%89gyptiennes,_Gigantesque_groupe_statuaire_d'Amenhotep_III_et_de_son_%C3%A9pouse_Tiyi_(49592908263).jpg",
+    "details": {
+      "en": "A monumental group statue of Amenhotep III and Queen Tiye. The group statue represents Amenhotep III and Queen Tiye. Royal statues of this kind communicate status and the importance of the royal family.",
+      "ar": "مجموعة تماثيل ضخمة لأمنحتب الثالث والملكة تي. تمثل المجموعة التمثالية أمنحتب الثالث والملكة تي. وكانت التماثيل الملكية من هذا النوع تُظهر مكانة الأسرة الحاكمة."
+    },
+    "imageAlt": {
+      "en": "Amenhotep III and Tiye Statue Group",
+      "ar": "تمثال أمنحتب الثالث والملكة تي"
+    }
+  },
+  {
+    "id": 19,
+    "name": {
+      "en": "Colossal Statue of Amenhotep III",
+      "ar": "تمثال أمنحتب الثالث الضخم"
+    },
+    "description": {
+      "en": "A colossal statue of a major New Kingdom ruler.",
+      "ar": "تمثال ضخم لأحد أبرز ملوك الدولة الحديثة."
+    },
+    "location": {
+      "en": "Egyptian Museum, Cairo",
+      "ar": "المتحف المصري، القاهرة"
+    },
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%89gypte%2C%20Le%20Caire%2C%20Mus%C3%A9e%20des%20Antiquit%C3%A9s%20%C3%89gyptiennes%2C%20Gigantesque%20statue%20d%27Amenhotep%20III%20%2849593411091%29.jpg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%89gypte,_Le_Caire,_Mus%C3%A9e_des_Antiquit%C3%A9s_%C3%89gyptiennes,_Gigantesque_statue_d'Amenhotep_III_(49593411091).jpg",
+    "details": {
+      "en": "A colossal statue of a major New Kingdom ruler. This colossal statue represents Amenhotep III. Its scale demonstrates the monumental style used for royal sculpture.",
+      "ar": "تمثال ضخم لأحد أبرز ملوك الدولة الحديثة. يمثل التمثال الضخم الملك أمنحتب الثالث، ويُظهر الحجم الكبير الأسلوب المستخدم في النحت الملكي الضخم."
+    },
+    "imageAlt": {
+      "en": "Colossal Statue of Amenhotep III",
+      "ar": "تمثال أمنحتب الثالث الضخم"
+    }
+  },
+  {
+    "id": 20,
+    "name": {
+      "en": "Statue of Queen Tiye",
+      "ar": "تمثال الملكة تي"
+    },
+    "description": {
+      "en": "A statue representing Queen Tiye, wife of Amenhotep III.",
+      "ar": "تمثال يصوّر الملكة تي زوجة أمنحتب الثالث."
+    },
+    "location": {
+      "en": "Egyptian Museum, Cairo",
+      "ar": "المتحف المصري، القاهرة"
+    },
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%89gypte%2C%20Le%20Caire%2C%20Mus%C3%A9e%20des%20Antiquit%C3%A9s%20%C3%89gyptiennes%2C%20Gigantesque%20statue%20de%20Tiyi%20%2849593410891%29.jpg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%89gypte,_Le_Caire,_Mus%C3%A9e_des_Antiquit%C3%A9s_%C3%89gyptiennes,_Gigantesque_statue_de_Tiyi_(49593410891).jpg",
+    "details": {
+      "en": "A statue representing Queen Tiye, wife of Amenhotep III. The statue represents Queen Tiye, wife of Amenhotep III. It is part of the museum’s collection of royal sculpture.",
+      "ar": "تمثال يصوّر الملكة تي زوجة أمنحتب الثالث. يمثل التمثال الملكة تي، زوجة أمنحتب الثالث، وهو جزء من مجموعة التماثيل الملكية بالمتحف."
+    },
+    "imageAlt": {
+      "en": "Statue of Queen Tiye",
+      "ar": "تمثال الملكة تي"
+    }
+  },
+  {
+    "id": 21,
+    "name": {
+      "en": "Weighing of the Heart Scene",
+      "ar": "مشهد وزن القلب"
+    },
+    "description": {
+      "en": "A funerary scene related to the judgment of the dead.",
+      "ar": "مشهد جنائزي مرتبط بمعتقد محاكمة المتوفى ووزن القلب."
+    },
+    "location": {
+      "en": "Egyptian Museum, Cairo",
+      "ar": "المتحف المصري، القاهرة"
+    },
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%89gypte%2C%20Le%20Caire%2C%20Mus%C3%A9e%20des%20Antiquit%C3%A9s%20%C3%89gyptiennes%2C%20La%20pes%C3%A9e%20de%20l%27%C3%A2me%20%2849593652767%29.jpg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%89gypte,_Le_Caire,_Mus%C3%A9e_des_Antiquit%C3%A9s_%C3%89gyptiennes,_La_pes%C3%A9e_de_l'%C3%A2me_(49593652767).jpg",
+    "details": {
+      "en": "A funerary scene related to the judgment of the dead. The scene represents the weighing of the heart, a central image in ancient Egyptian ideas about judgement after death.",
+      "ar": "مشهد جنائزي مرتبط بمعتقد محاكمة المتوفى ووزن القلب. يمثل المشهد وزن القلب، وهو موضوع أساسي في التصورات المصرية القديمة عن الحساب بعد الموت."
+    },
+    "imageAlt": {
+      "en": "Weighing of the Heart Scene",
+      "ar": "مشهد وزن القلب"
+    }
+  },
+  {
+    "id": 22,
+    "name": {
+      "en": "Ancient Egyptian Bed",
+      "ar": "سرير مصري قديم"
+    },
+    "description": {
+      "en": "An ancient bed showing Egyptian furniture craftsmanship.",
+      "ar": "سرير أثري يُظهر مهارة صناعة الأثاث في مصر القديمة."
+    },
+    "location": {
+      "en": "Egyptian Museum, Cairo",
+      "ar": "المتحف المصري، القاهرة"
+    },
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%89gypte%2C%20Le%20Caire%2C%20Mus%C3%A9e%20des%20Antiquit%C3%A9s%20%C3%89gyptiennes%2C%20Lit%20trouv%C3%A9%20dans%20une%20tombe%20%2849592907403%29.jpg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%89gypte,_Le_Caire,_Mus%C3%A9e_des_Antiquit%C3%A9s_%C3%89gyptiennes,_Lit_trouv%C3%A9_dans_une_tombe_(49592907403).jpg",
+    "details": {
+      "en": "An ancient bed showing Egyptian furniture craftsmanship. The bed was found in a tomb and is part of the collection of ancient furniture. It provides evidence of furniture forms used in funerary settings.",
+      "ar": "سرير أثري يُظهر مهارة صناعة الأثاث في مصر القديمة. عُثر على السرير داخل مقبرة، وهو جزء من مجموعة الأثاث الأثري. ويقدم مثالًا على أشكال الأثاث المستخدمة في السياقات الجنائزية."
+    },
+    "imageAlt": {
+      "en": "Ancient Egyptian Bed",
+      "ar": "سرير مصري قديم"
+    }
+  },
+  {
+    "id": 23,
+    "name": {
+      "en": "Model Sailing Boats",
+      "ar": "نماذج مراكب شراعية"
+    },
+    "description": {
+      "en": "Miniature boats illustrating river travel in ancient Egypt.",
+      "ar": "نماذج مراكب مصغرة توضّح السفر النهري في مصر القديمة."
+    },
+    "location": {
+      "en": "Egyptian Museum, Cairo",
+      "ar": "المتحف المصري، القاهرة"
+    },
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%89gypte%2C%20Le%20Caire%2C%20Mus%C3%A9e%20des%20Antiquit%C3%A9s%20%C3%89gyptiennes%2C%20Maquettes%20de%20bateaux%20%C3%A0%20voile%20de%20l%27%C3%89gypte%20antique%20%2849593413806%29.jpg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%89gypte,_Le_Caire,_Mus%C3%A9e_des_Antiquit%C3%A9s_%C3%89gyptiennes,_Maquettes_de_bateaux_%C3%A0_voile_de_l'%C3%89gypte_antique_(49593413806).jpg",
+    "details": {
+      "en": "Miniature boats illustrating river travel in ancient Egypt. These models show sailing boats from ancient Egypt. They help illustrate the importance of boats and the Nile in Egyptian life.",
+      "ar": "نماذج مراكب مصغرة توضّح السفر النهري في مصر القديمة. تعرض النماذج مراكب شراعية من مصر القديمة، وتوضح أهمية المراكب ونهر النيل في حياة المصريين القدماء."
+    },
+    "imageAlt": {
+      "en": "Model Sailing Boats",
+      "ar": "نماذج مراكب شراعية"
+    }
+  },
+  {
+    "id": 24,
+    "name": {
+      "en": "Funerary Masks of Yuya and Thuya",
+      "ar": "الأقنعة الجنائزية ليويا وتويا"
+    },
+    "description": {
+      "en": "Funerary masks associated with Yuya and Thuya.",
+      "ar": "أقنعة جنائزية مرتبطة بيويا وتويا."
+    },
+    "location": {
+      "en": "Egyptian Museum, Cairo",
+      "ar": "المتحف المصري، القاهرة"
+    },
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%89gypte%2C%20Le%20Caire%2C%20Mus%C3%A9e%20des%20Antiquit%C3%A9s%20%C3%89gyptiennes%2C%20masques%20fun%C3%A9raires%20de%20Yuya%20%C3%A0%20droite%20et%20de%20Thuya%20%C3%A0%20gauche%20%2849593652312%29.jpg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%89gypte,_Le_Caire,_Mus%C3%A9e_des_Antiquit%C3%A9s_%C3%89gyptiennes,_masques_fun%C3%A9raires_de_Yuya_%C3%A0_droite_et_de_Thuya_%C3%A0_gauche_(49593652312).jpg",
+    "details": {
+      "en": "Funerary masks associated with Yuya and Thuya. The funerary masks belonged to Yuya and Thuya. They are part of the burial equipment associated with their tomb.",
+      "ar": "أقنعة جنائزية مرتبطة بيويا وتويا. يخص القناعان الجنائزيان يويا وتويا، وهما من المقتنيات المرتبطة بتجهيزات مقبرتهما."
+    },
+    "imageAlt": {
+      "en": "Funerary Masks of Yuya and Thuya",
+      "ar": "الأقنعة الجنائزية ليويا وتويا"
+    }
+  },
+  {
+    "id": 25,
+    "name": {
+      "en": "Mummy of Ramesses III",
+      "ar": "مومياء رمسيس الثالث"
+    },
+    "description": {
+      "en": "The preserved mummy of a king of the Twentieth Dynasty.",
+      "ar": "مومياء أحد ملوك الأسرة العشرين."
+    },
+    "location": {
+      "en": "Egyptian Museum, Cairo",
+      "ar": "المتحف المصري، القاهرة"
+    },
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%89gypte%2C%20Le%20Caire%2C%20Mus%C3%A9e%20des%20Antiquit%C3%A9s%20%C3%89gyptiennes%2C%20Momie%20de%20Rams%C3%A8s%20III%20%2849592907058%29.jpg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%89gypte,_Le_Caire,_Mus%C3%A9e_des_Antiquit%C3%A9s_%C3%89gyptiennes,_Momie_de_Rams%C3%A8s_III_(49592907058).jpg",
+    "details": {
+      "en": "The preserved mummy of a king of the Twentieth Dynasty. The mummy is identified as Ramesses III. It is an important part of the museum’s collection relating to royal burials.",
+      "ar": "مومياء أحد ملوك الأسرة العشرين. تُنسب المومياء إلى الملك رمسيس الثالث، وهي من القطع المهمة المرتبطة بالدفن الملكي في مجموعة المتحف."
+    },
+    "imageAlt": {
+      "en": "Mummy of Ramesses III",
+      "ar": "مومياء رمسيس الثالث"
+    }
+  },
+  {
+    "id": 26,
+    "name": {
+      "en": "Narmer Palette",
+      "ar": "لوحة نارمر"
+    },
+    "description": {
+      "en": "A ceremonial palette associated with the early dynastic period and Egypt's unification.",
+      "ar": "لوحة احتفالية من بداية عصر الأسرات وترتبط بتوحيد مصر."
+    },
+    "location": {
+      "en": "Egyptian Museum, Cairo",
+      "ar": "المتحف المصري، القاهرة"
+    },
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%89gypte%2C%20Le%20Caire%2C%20Mus%C3%A9e%20des%20Antiquit%C3%A9s%20%C3%89gyptiennes%2C%20Palette%20de%20Narmer%2C%20XXXIIe%20si%C3%A8cle%20avant%20notre%20%C3%A8re%20%2849593650582%29.jpg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%89gypte,_Le_Caire,_Mus%C3%A9e_des_Antiquit%C3%A9s_%C3%89gyptiennes,_Palette_de_Narmer,_XXXIIe_si%C3%A8cle_avant_notre_%C3%A8re_(49593650582).jpg",
+    "details": {
+      "en": "A ceremonial palette associated with the early dynastic period and Egypt's unification. The Narmer Palette is an early royal ceremonial palette. Its carved scenes are important for understanding early kingship and Egyptian visual symbolism.",
+      "ar": "لوحة احتفالية من بداية عصر الأسرات وترتبط بتوحيد مصر. لوحة نارمر لوحة احتفالية ملكية من بدايات التاريخ المصري. وتُعد مشاهدها المنقوشة مهمة لفهم الملكية المبكرة والرموز الفنية المصرية."
+    },
+    "imageAlt": {
+      "en": "Narmer Palette",
+      "ar": "لوحة نارمر"
+    }
+  },
+  {
+    "id": 27,
+    "name": {
+      "en": "Golden Shrine of Tutankhamun",
+      "ar": "المقصورة الذهبية لتوت عنخ آمون"
+    },
+    "description": {
+      "en": "A wooden funerary shrine covered with gold.",
+      "ar": "مقصورة جنائزية خشبية مغطاة بالذهب."
+    },
+    "location": {
+      "en": "Egyptian Museum, Cairo",
+      "ar": "المتحف المصري، القاهرة"
+    },
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%89gypte%2C%20Le%20Caire%2C%20Mus%C3%A9e%20des%20Antiquit%C3%A9s%20%C3%89gyptiennes%2C%20Sanctuaire%20de%20bois%20de%20ch%C3%AAne%20recouvert%20d%27or%20contenant%20le%20sarcophage%20de%20Tout%C3%A2nkhamon%20%2849593647942%29.jpg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%89gypte,_Le_Caire,_Mus%C3%A9e_des_Antiquit%C3%A9s_%C3%89gyptiennes,_Sanctuaire_de_bois_de_ch%C3%AAne_recouvert_d'or_contenant_le_sarcophage_de_Tout%C3%A2nkhamon_(49593647942).jpg",
+    "details": {
+      "en": "A wooden funerary shrine covered with gold. The wooden shrine is covered with gold and is associated with Tutankhamun’s burial equipment. It formed part of the nested funerary arrangements in the tomb.",
+      "ar": "مقصورة جنائزية خشبية مغطاة بالذهب. المقصورة الخشبية مغطاة بالذهب وترتبط بتجهيزات دفن توت عنخ آمون، وكانت جزءًا من الترتيبات الجنائزية المتداخلة داخل المقبرة."
+    },
+    "imageAlt": {
+      "en": "Golden Shrine of Tutankhamun",
+      "ar": "المقصورة الذهبية لتوت عنخ آمون"
+    }
+  },
+  {
+    "id": 28,
+    "name": {
+      "en": "Sarcophagus of Queen Isetemkheb D",
+      "ar": "تابوت الملكة إيزت إم خب"
+    },
+    "description": {
+      "en": "A decorated sarcophagus belonging to Queen Isetemkheb D.",
+      "ar": "تابوت مزخرف يعود إلى الملكة إيزت إم خب."
+    },
+    "location": {
+      "en": "Egyptian Museum, Cairo",
+      "ar": "المتحف المصري، القاهرة"
+    },
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%89gypte%2C%20Le%20Caire%2C%20Mus%C3%A9e%20des%20Antiquit%C3%A9s%20%C3%89gyptiennes%2C%20Sarcophage%20de%20la%20reine%20Iset-em-kheb%20D%20%2849593406826%29.jpg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%89gypte,_Le_Caire,_Mus%C3%A9e_des_Antiquit%C3%A9s_%C3%89gyptiennes,_Sarcophage_de_la_reine_Iset-em-kheb_D_(49593406826).jpg",
+    "details": {
+      "en": "A decorated sarcophagus belonging to Queen Isetemkheb D. This sarcophagus belonged to Queen Isetemkheb D. It is an example of the decorated coffins and sarcophagi used in ancient Egyptian burials.",
+      "ar": "تابوت مزخرف يعود إلى الملكة إيزت إم خب. يخص هذا التابوت الملكة إيسيت إم خب D، ويقدم مثالًا على التوابيت المزخرفة المستخدمة في الدفن بمصر القديمة."
+    },
+    "imageAlt": {
+      "en": "Sarcophagus of Queen Isetemkheb D",
+      "ar": "تابوت الملكة إيزت إم خب"
+    }
+  },
+  {
+    "id": 29,
+    "name": {
+      "en": "Tutankhamun's Golden Throne",
+      "ar": "عرش توت عنخ آمون الذهبي"
+    },
+    "description": {
+      "en": "A richly decorated royal throne from Tutankhamun's tomb.",
+      "ar": "عرش ملكي مزخرف عُثر عليه في مقبرة توت عنخ آمون."
+    },
+    "location": {
+      "en": "Egyptian Museum, Cairo",
+      "ar": "المتحف المصري، القاهرة"
+    },
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%89gypte%2C%20Le%20Caire%2C%20Mus%C3%A9e%20des%20Antiquit%C3%A9s%20%C3%89gyptiennes%2C%20Tr%C3%B4ne%20d%27or%20de%20Tout%C3%A2nkhamon%20%2849592908848%29.jpg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%89gypte,_Le_Caire,_Mus%C3%A9e_des_Antiquit%C3%A9s_%C3%89gyptiennes,_Tr%C3%B4ne_d'or_de_Tout%C3%A2nkhamon_(49592908848).jpg",
+    "details": {
+      "en": "A richly decorated royal throne from Tutankhamun's tomb. The golden throne is one of the well-known objects associated with Tutankhamun. Its decoration combines royal imagery with finely worked materials.",
+      "ar": "عرش ملكي مزخرف عُثر عليه في مقبرة توت عنخ آمون. يُعد العرش الذهبي من أشهر المقتنيات المرتبطة بتوت عنخ آمون، وتجمع زخارفه بين الرموز الملكية ودقة الصناعة."
+    },
+    "imageAlt": {
+      "en": "Tutankhamun's Golden Throne",
+      "ar": "عرش توت عنخ آمون الذهبي"
+    }
+  },
+  {
+    "id": 30,
+    "name": {
+      "en": "Canopic Vases",
+      "ar": "الأواني الكانوبية"
+    },
+    "description": {
+      "en": "Vessels used during mummification to hold and protect organs.",
+      "ar": "أوانٍ استُخدمت أثناء التحنيط لحفظ أحشاء المتوفى."
+    },
+    "location": {
+      "en": "Egyptian Museum, Cairo",
+      "ar": "المتحف المصري، القاهرة"
+    },
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%89gypte%2C%20Le%20Caire%2C%20Mus%C3%A9e%20des%20Antiquit%C3%A9s%20%C3%89gyptiennes%2C%20Vases%20Canopes%20%2849592902488%29.jpg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%89gypte,_Le_Caire,_Mus%C3%A9e_des_Antiquit%C3%A9s_%C3%89gyptiennes,_Vases_Canopes_(49592902488).jpg",
+    "details": {
+      "en": "Vessels used during mummification to hold and protect organs. Canopic vessels were used in ancient Egyptian burial practices to hold and protect the preserved internal organs of the deceased.",
+      "ar": "أوانٍ استُخدمت أثناء التحنيط لحفظ أحشاء المتوفى. استُخدمت الأواني الكانوبية في الطقوس الجنائزية المصرية لحفظ وحماية أحشاء المتوفى بعد التحنيط."
+    },
+    "imageAlt": {
+      "en": "Canopic Vases",
+      "ar": "الأواني الكانوبية"
+    }
+  }
+]
