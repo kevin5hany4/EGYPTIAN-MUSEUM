@@ -19,7 +19,6 @@ body{background:#0F172A;color:#fff;transition:.25s}
 .image-fallback,.craft-icon{height:250px;align-items:center;justify-content:center;background:#334155;text-align:center}
 .image-fallback{display:none;padding:20px}
 .craft-icon{display:flex;font-size:85px}
-.topic-card .craft-icon{height:140px;font-size:64px}
 .feature-section{border-radius:15px;padding:35px 20px;text-align:center}
 body.light-mode{background:#F1F5F9;color:#1E293B}
 .light-mode .navbar{background:#E2E8F0!important}
@@ -28,6 +27,10 @@ body.light-mode{background:#F1F5F9;color:#1E293B}
 .light-mode .museum-card .card-text,.light-mode .feature-section p{color:#475569}
 .light-mode .museum-card img,.light-mode .craft-icon,.light-mode .image-fallback{background:#E2E8F0}
 @media(max-width:600px){.museum-card{width:100%}.cards-container{justify-content:center}}
+.section-box{border:1px solid #334155;border-radius:12px;padding:14px 18px;margin-bottom:12px}
+.section-box summary{font-size:1.4rem;font-weight:700;cursor:pointer}
+.section-box[open] summary{margin-bottom:18px}
+.light-mode .section-box{border-color:#CBD5E1}
 </style>
 </head>
 <body>
@@ -55,58 +58,56 @@ body.light-mode{background:#F1F5F9;color:#1E293B}
 </nav>
 
 <main class="container py-4">
-  <section class="mb-5">
-    <h2 class="section-title" data-en="Ancient Egyptian Pharaohs" data-ar="ملوك مصر القديمة">Ancient Egyptian Pharaohs</h2>
+  <details class="section-box">
+    <summary data-en="Ancient Egyptian Pharaohs" data-ar="ملوك مصر القديمة">Ancient Egyptian Pharaohs</summary>
     <div id="pharohs-list" class="cards-container"></div>
-  </section>
+  </details>
 
-  <section class="mb-5">
-    <h2 class="section-title" data-en="Ancient Egyptian Artifacts" data-ar="الآثار المصرية القديمة">Ancient Egyptian Artifacts</h2>
+  <details class="section-box">
+    <summary data-en="Ancient Egyptian Artifacts" data-ar="الآثار المصرية القديمة">Ancient Egyptian Artifacts</summary>
     <div id="artifacts-list" class="cards-container"></div>
-  </section>
+  </details>
 
-  <section class="mb-5">
-    <h2 class="section-title" data-en="Egyptian Heritage Crafts" data-ar="الحرف التراثية المصرية">Egyptian Heritage Crafts</h2>
+  <details class="section-box">
+    <summary data-en="Egyptian Heritage Crafts" data-ar="الحرف التراثية المصرية">Egyptian Heritage Crafts</summary>
     <p class="mb-4" data-en="Discover traditional Egyptian crafts and learn how they are made." data-ar="اكتشف الحرف المصرية التقليدية وتعلم كيفية تنفيذها.">Discover traditional Egyptian crafts and learn how they are made.</p>
     <div id="crafts-list" class="cards-container"></div>
-  </section>
+  </details>
 
-  <section class="mb-5 feature-section">
-    <h2 class="section-title" data-en="Learn Ancient Egyptian Writing" data-ar="تعلم الكتابة المصرية القديمة">Learn Ancient Egyptian Writing</h2>
+  <details class="section-box">
+    <summary data-en="Learn Ancient Egyptian Writing" data-ar="تعلم الكتابة المصرية القديمة">Learn Ancient Egyptian Writing</summary>
     <p class="mb-4" data-en="Discover hieroglyphic signs and learn their sounds and forms." data-ar="اكتشف العلامات الهيروغليفية وتعلم نطقها وكتابتها.">Discover hieroglyphic signs and learn their sounds and forms.</p>
     <a href="hieroglyphs.html" class="btn btn-warning btn-lg" data-en="Learn Hieroglyphs" data-ar="تعلم الهيروغليفية">Learn Hieroglyphs</a>
-  </section>
+  </details>
 
-  <section class="mb-5 feature-section">
-    <h2 class="section-title" data-en="Ancient Egyptian Customs and Traditions" data-ar="العادات والتقاليد في مصر القديمة">Ancient Egyptian Customs and Traditions</h2>
+  <details class="section-box">
+    <summary data-en="Ancient Egyptian Customs and Traditions" data-ar="العادات والتقاليد في مصر القديمة">Ancient Egyptian Customs and Traditions</summary>
     <p class="mb-4" data-en="Discover the customs and traditions of ancient Egypt." data-ar="اكتشف عادات وتقاليد المصريين القدماء.">Discover the customs and traditions of ancient Egypt.</p>
     <a href="customs.html" class="btn btn-warning btn-lg" data-en="Explore Ancient Customs" data-ar="اكتشف العادات القديمة">Explore Ancient Customs</a>
-  </section>
+  </details>
 
-  <section class="mb-5">
-    <h2 class="section-title" data-en="More About Ancient Egypt" data-ar="المزيد عن مصر القديمة">More About Ancient Egypt</h2>
-    <div id="topics-list" class="cards-container justify-content-center"></div>
-  </section>
+  <div id="topic-sections"></div>
 </main>
 
 <script>
 let currentLanguage='en', allPharaohs=[], allArtifacts=[], allCrafts=[];
 
-// file name | icon | English | Arabic | English description | Arabic description
+// file name | English title | Arabic title
 const topics=[
-['religion','☀️','Religion and Beliefs','الدين والمعتقدات','Gods, mummification and the afterlife.','الآلهة والتحنيط والحياة بعد الموت.'],
-['medicine','🩺','Medicine','الطب','Doctors, medicines and medical papyri.','الأطباء والأدوية والبرديات الطبية.'],
-['science','📐','Science','العلوم','Mathematics, astronomy and engineering.','الرياضيات والفلك والهندسة.'],
-['agriculture','🌾','Agriculture','الزراعة','The Nile, crops and irrigation.','نهر النيل والمحاصيل والري.'],
-['daily','🏠','Daily Life','الحياة اليومية','Homes, food and games.','المنازل والأطعمة والألعاب.'],
-['arts','🎨','Arts','الفنون','Music, painting and dance.','الموسيقى والرسم والرقص.'],
-['army','🛡️','Army','الجيش','Soldiers, chariots and weapons.','الجنود والعربات الحربية والأسلحة.'],
-['clothing','👑','Clothing and Adornment','الملابس والزينة','Linen, jewelry and crowns.','الكتان والحلي والتيجان.'],
-['trade','⚖️','Trade and Economy','التجارة والاقتصاد','Markets and exchange.','الأسواق والتبادل التجاري.'],
-['literature','📜','Literature','الأدب','Stories, hymns and wisdom.','القصص والأناشيد والحكم.'],
-['architecture','🏛️','Architecture','العمارة','Temples, pyramids and tombs.','المعابد والأهرامات والمقابر.'],
-['geography','🌴','Geography','الجغرافيا','The Nile, Delta and oases.','النيل والدلتا والواحات.']
+['religion','Religion and Beliefs','الدين والمعتقدات'],
+['medicine','Medicine','الطب'],
+['science','Science','العلوم'],
+['agriculture','Agriculture','الزراعة'],
+['daily','Daily Life','الحياة اليومية'],
+['arts','Arts','الفنون'],
+['army','Army','الجيش'],
+['clothing','Clothing and Adornment','الملابس والزينة'],
+['trade','Trade and Economy','التجارة والاقتصاد'],
+['literature','Literature','الأدب'],
+['architecture','Architecture','العمارة'],
+['geography','Geography','الجغرافيا']
 ];
+const topicData={}, opened=new Set();
 
 const pick=(en,ar)=>currentLanguage==='ar'?ar:en;
 function getText(v){return v&&typeof v==='object'?(v[currentLanguage]||v.en||''):(v||'')}
@@ -156,10 +157,14 @@ const more=()=>pick('Read More','اقرأ المزيد');
 function displayPharaohs(){fill('pharohs-list',allPharaohs,p=>makeCard(imageTop(p),getText(p.name),getText(p.description),more(),()=>openPharaoh(p)))}
 function displayArtifacts(){fill('artifacts-list',allArtifacts,a=>makeCard(imageTop(a),getText(a.name),getText(a.description),more(),()=>openArtifact(a)))}
 function displayCrafts(){fill('crafts-list',allCrafts,c=>makeCard([el('div','craft-icon',c.icon||'🏺')],getText(c.name),getText(c.description),more(),()=>openCraft(c)))}
-function displayTopics(){fill('topics-list',topics,([file,icon,en,ar,den,dar])=>{
-  const card=makeCard([el('div','craft-icon',icon)],pick(en,ar),pick(den,dar),pick('Explore','استكشف'),()=>location.href=file+'.html');
-  card.classList.add('topic-card');
-  return card;
+function displayTopics(){fill('topic-sections',topics,([file,en,ar])=>{
+  const section=el('details','section-box'), list=el('div','cards-container');
+  list.append(...(topicData[file]||[]).map(i=>makeCard([el('div','craft-icon',i.icon)],getText(i.name),getText(i.description),more(),
+    ()=>location.href=file+'-details.html?id='+encodeURIComponent(i.id))));
+  section.open=opened.has(file);
+  section.ontoggle=()=>section.open?opened.add(file):opened.delete(file);
+  section.append(el('summary','',pick(en,ar)),list);
+  return section;
 })}
 
 function load(file,done){
@@ -169,6 +174,7 @@ load('egyptian_pharaohs.json',d=>{allPharaohs=d;displayPharaohs()});
 load('egyptian_artifacts.json',d=>{allArtifacts=d;displayArtifacts()});
 load('egyptian_crafts.json',d=>{allCrafts=d;displayCrafts()});
 displayTopics();
+topics.forEach(([file])=>load('egyptian_'+file+'.json',d=>{topicData[file]=d;displayTopics()}));
 </script>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
