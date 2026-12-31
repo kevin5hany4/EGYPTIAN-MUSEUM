@@ -1,181 +1,755 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Egyptian Museum</title>
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-<style>
-body{background:#0F172A;color:#fff;transition:.25s}
-.navbar{background:#111827!important}
-.museum-card,.feature-section{background:#1E293B;color:#fff;border:1px solid #334155}
-.museum-card{width:18rem}
-.museum-card .card-body{display:flex;flex-direction:column}
-.museum-card .card-text,.feature-section p{color:#CBD5E1}
-.museum-card img{height:250px;width:100%;object-fit:contain;background:#334155}
-.museum-card .btn{margin-top:auto;align-self:flex-start}
-.cards-container{display:flex;flex-wrap:wrap;gap:20px}
-.section-title{font-weight:700;margin-bottom:20px}
-.image-fallback,.craft-icon{height:250px;align-items:center;justify-content:center;background:#334155;text-align:center}
-.image-fallback{display:none;padding:20px}
-.craft-icon{display:flex;font-size:85px}
-.feature-section{border-radius:15px;padding:35px 20px;text-align:center}
-body.light-mode{background:#F1F5F9;color:#1E293B}
-.light-mode .navbar{background:#E2E8F0!important}
-.light-mode .navbar .text-white{color:#1E293B!important}
-.light-mode .museum-card,.light-mode .feature-section{background:#fff;color:#1E293B;border-color:#CBD5E1}
-.light-mode .museum-card .card-text,.light-mode .feature-section p{color:#475569}
-.light-mode .museum-card img,.light-mode .craft-icon,.light-mode .image-fallback{background:#E2E8F0}
-@media(max-width:600px){.museum-card{width:100%}.cards-container{justify-content:center}}
-.section-box{border:1px solid #334155;border-radius:12px;padding:14px 18px;margin-bottom:12px}
-.section-box summary{font-size:1.4rem;font-weight:700;cursor:pointer}
-.section-box[open] summary{margin-bottom:18px}
-.light-mode .section-box{border-color:#CBD5E1}
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Egyptian Museum</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background: #0F172A;
+            color: #fff;
+            transition: .25s;
+        }
+
+        .navbar {
+            background: #111827 !important;
+        }
+
+        .museum-card {
+            background: #1E293B;
+            color: #fff;
+            border: 1px solid #334155;
+            width: 18rem;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .museum-card .card-body {
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+        }
+
+        .museum-card .card-text {
+            color: #CBD5E1;
+        }
+
+        .museum-card img {
+            height: 250px;
+            width: 100%;
+            object-fit: contain;
+            background: #334155;
+        }
+
+        .museum-card .btn {
+            margin-top: auto;
+            align-self: flex-start;
+        }
+
+        .cards-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .section-title {
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        .image-fallback {
+            height: 250px;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            background: #334155;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .craft-icon {
+            height: 250px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 85px;
+            background: #334155;
+        }
+
+        /* Hieroglyphs Section */
+
+        .hieroglyph-section {
+            background: #1E293B;
+            border: 1px solid #334155;
+            border-radius: 15px;
+            padding: 35px 20px;
+            text-align: center;
+        }
+
+        .hieroglyph-section p {
+            color: #CBD5E1;
+        }
+
+        /* Light Mode */
+
+        body.light-mode {
+            background: #F1F5F9;
+            color: #1E293B;
+        }
+
+        .light-mode .navbar {
+            background: #E2E8F0 !important;
+        }
+
+        .light-mode .navbar .text-white {
+            color: #1E293B !important;
+        }
+
+        .light-mode .museum-card {
+            background: #fff;
+            color: #1E293B;
+            border-color: #CBD5E1;
+        }
+
+        .light-mode .museum-card .card-text {
+            color: #475569;
+        }
+
+        .light-mode .museum-card img,
+        .light-mode .craft-icon {
+            background: #E2E8F0;
+        }
+
+        .light-mode .hieroglyph-section {
+            background: #fff;
+            border-color: #CBD5E1;
+        }
+
+        .light-mode .hieroglyph-section p {
+            color: #475569;
+        }
+
+        /* Ancient Customs Section */
+        .customs-section {
+            background: #1E293B;
+            border: 1px solid #334155;
+            border-radius: 15px;
+            padding: 35px 20px;
+            text-align: center;
+        }
+
+        .customs-section p {
+            color: #CBD5E1;
+        }
+
+        .light-mode .customs-section {
+            background: #fff;
+            border-color: #CBD5E1;
+        }
+
+        .light-mode .customs-section p {
+            color: #475569;
+        }
+
+        @media (max-width: 600px) {
+            .museum-card {
+                width: 100%;
+            }
+
+            .cards-container {
+                justify-content: center;
+            }
+        }
+    </style>
 </head>
+
 <body>
 
+<!-- NAVBAR -->
+
 <nav class="navbar navbar-dark p-3">
-  <div class="container d-flex flex-wrap gap-2 justify-content-between align-items-center">
-    <h3 class="text-white mb-0" data-en="Egyptian Museum" data-ar="المتحف المصري">Egyptian Museum</h3>
-    <div class="d-flex gap-2">
-      <div class="dropdown">
-        <button class="btn btn-secondary dropdown-toggle" id="theme-button" data-bs-toggle="dropdown">Dark</button>
-        <ul class="dropdown-menu">
-          <li><button class="dropdown-item" onclick="setTheme('dark')">Dark</button></li>
-          <li><button class="dropdown-item" onclick="setTheme('light')">Light</button></li>
-        </ul>
-      </div>
-      <div class="dropdown">
-        <button class="btn btn-secondary dropdown-toggle" id="language-button" data-bs-toggle="dropdown">EN</button>
-        <ul class="dropdown-menu">
-          <li><button class="dropdown-item" onclick="setLanguage('en')">English</button></li>
-          <li><button class="dropdown-item" onclick="setLanguage('ar')">العربية</button></li>
-        </ul>
-      </div>
+    <div class="container d-flex flex-wrap gap-2 justify-content-between align-items-center">
+
+        <h3 class="text-white mb-0" id="site-title">
+            Egyptian Museum
+        </h3>
+
+        <div class="d-flex gap-2">
+
+            <!-- Theme Button -->
+
+            <div class="dropdown">
+                <button class="btn btn-secondary dropdown-toggle"
+                        id="theme-button"
+                        data-bs-toggle="dropdown">
+                    Dark
+                </button>
+
+                <ul class="dropdown-menu">
+                    <li>
+                        <button class="dropdown-item"
+                                onclick="setTheme('dark')">
+                            Dark
+                        </button>
+                    </li>
+
+                    <li>
+                        <button class="dropdown-item"
+                                onclick="setTheme('light')">
+                            Light
+                        </button>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Language Button -->
+
+            <div class="dropdown">
+                <button class="btn btn-secondary dropdown-toggle"
+                        id="language-button"
+                        data-bs-toggle="dropdown">
+                    EN
+                </button>
+
+                <ul class="dropdown-menu">
+                    <li>
+                        <button class="dropdown-item"
+                                onclick="setLanguage('en')">
+                            English
+                        </button>
+                    </li>
+
+                    <li>
+                        <button class="dropdown-item"
+                                onclick="setLanguage('ar')">
+                            العربية
+                        </button>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
     </div>
-  </div>
 </nav>
 
+
 <main class="container py-4">
-  <details class="section-box">
-    <summary data-en="Ancient Egyptian Pharaohs" data-ar="ملوك مصر القديمة">Ancient Egyptian Pharaohs</summary>
-    <div id="pharohs-list" class="cards-container"></div>
-  </details>
 
-  <details class="section-box">
-    <summary data-en="Ancient Egyptian Artifacts" data-ar="الآثار المصرية القديمة">Ancient Egyptian Artifacts</summary>
-    <div id="artifacts-list" class="cards-container"></div>
-  </details>
+    <!-- PHARAOHS SECTION -->
 
-  <details class="section-box">
-    <summary data-en="Egyptian Heritage Crafts" data-ar="الحرف التراثية المصرية">Egyptian Heritage Crafts</summary>
-    <p class="mb-4" data-en="Discover traditional Egyptian crafts and learn how they are made." data-ar="اكتشف الحرف المصرية التقليدية وتعلم كيفية تنفيذها.">Discover traditional Egyptian crafts and learn how they are made.</p>
-    <div id="crafts-list" class="cards-container"></div>
-  </details>
+    <section class="mb-5">
 
-  <details class="section-box">
-    <summary data-en="Learn Ancient Egyptian Writing" data-ar="تعلم الكتابة المصرية القديمة">Learn Ancient Egyptian Writing</summary>
-    <p class="mb-4" data-en="Discover hieroglyphic signs and learn their sounds and forms." data-ar="اكتشف العلامات الهيروغليفية وتعلم نطقها وكتابتها.">Discover hieroglyphic signs and learn their sounds and forms.</p>
-    <a href="hieroglyphs.html" class="btn btn-warning btn-lg" data-en="Learn Hieroglyphs" data-ar="تعلم الهيروغليفية">Learn Hieroglyphs</a>
-  </details>
+        <h2 class="section-title" id="pharaohs-title">
+            Ancient Egyptian Pharaohs
+        </h2>
 
-  <details class="section-box">
-    <summary data-en="Ancient Egyptian Customs and Traditions" data-ar="العادات والتقاليد في مصر القديمة">Ancient Egyptian Customs and Traditions</summary>
-    <p class="mb-4" data-en="Discover the customs and traditions of ancient Egypt." data-ar="اكتشف عادات وتقاليد المصريين القدماء.">Discover the customs and traditions of ancient Egypt.</p>
-    <a href="customs.html" class="btn btn-warning btn-lg" data-en="Explore Ancient Customs" data-ar="اكتشف العادات القديمة">Explore Ancient Customs</a>
-  </details>
+        <div id="pharohs-list" class="cards-container"></div>
 
-  <div id="topic-sections"></div>
+    </section>
+
+
+    <!-- ARTIFACTS SECTION -->
+
+    <section class="mb-5">
+
+        <h2 class="section-title" id="artifacts-title">
+            Ancient Egyptian Artifacts
+        </h2>
+
+        <div id="artifacts-list" class="cards-container"></div>
+
+    </section>
+
+
+    <!-- HERITAGE CRAFTS SECTION -->
+
+    <section class="mb-5">
+
+        <h2 class="section-title" id="crafts-title">
+            Egyptian Heritage Crafts
+        </h2>
+
+        <p id="crafts-description" class="mb-4">
+            Discover traditional Egyptian crafts and learn how they are made.
+        </p>
+
+        <div id="crafts-list" class="cards-container"></div>
+
+    </section>
+
+
+    <!-- HIEROGLYPHS SECTION -->
+
+    <section class="mb-5">
+
+        <div class="hieroglyph-section">
+
+            <h2 class="section-title" id="hieroglyphs-title">
+                Learn Ancient Egyptian Writing
+            </h2>
+
+            <p id="hieroglyphs-description" class="mb-4">
+                Discover hieroglyphic signs and learn their sounds and forms.
+            </p>
+
+            <a href="hieroglyphs.html"
+               class="btn btn-warning btn-lg"
+               id="hieroglyphs-button">
+
+                Learn Hieroglyphs
+
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- ANCIENT CUSTOMS SECTION -->
+
+    <section class="mb-5">
+
+        <div class="customs-section">
+
+            <h2 class="section-title" id="customs-title">
+                Ancient Egyptian Customs and Traditions
+            </h2>
+
+            <p id="customs-description" class="mb-4">
+                Discover the customs and traditions of ancient Egypt.
+            </p>
+
+            <a href="customs.html"
+               class="btn btn-warning btn-lg"
+               id="customs-button">
+                Explore Ancient Customs
+            </a>
+
+        </div>
+
+    </section>
+
 </main>
 
+
 <script>
-let currentLanguage='en', allPharaohs=[], allArtifacts=[], allCrafts=[];
 
-// file name | English title | Arabic title
-const topics=[
-['religion','Religion and Beliefs','الدين والمعتقدات'],
-['medicine','Medicine','الطب'],
-['science','Science','العلوم'],
-['agriculture','Agriculture','الزراعة'],
-['daily','Daily Life','الحياة اليومية'],
-['arts','Arts','الفنون'],
-['army','Army','الجيش'],
-['clothing','Clothing and Adornment','الملابس والزينة'],
-['trade','Trade and Economy','التجارة والاقتصاد'],
-['literature','Literature','الأدب'],
-['architecture','Architecture','العمارة'],
-['geography','Geography','الجغرافيا']
-];
-const topicData={}, opened=new Set();
+let currentLanguage = 'en';
 
-const pick=(en,ar)=>currentLanguage==='ar'?ar:en;
-function getText(v){return v&&typeof v==='object'?(v[currentLanguage]||v.en||''):(v||'')}
-function el(tag,cls,text){const e=document.createElement(tag);e.className=cls||'';if(text)e.textContent=text;return e}
+let allPharaohs = [];
+let allArtifacts = [];
+let allCrafts = [];
 
-function setTheme(mode){
-  document.body.classList.toggle('light-mode',mode==='light');
-  document.getElementById('theme-button').textContent=mode==='dark'?'Dark':'Light';
+
+// GET TEXT
+
+function getText(value) {
+
+    if (value && typeof value === 'object') {
+        return value[currentLanguage] || value.en || '';
+    }
+
+    return value || '';
 }
 
-function setLanguage(lang){
-  currentLanguage=lang;
-  document.documentElement.lang=lang;
-  document.body.dir=lang==='ar'?'rtl':'ltr';
-  document.getElementById('language-button').textContent=lang.toUpperCase();
-  document.querySelectorAll('[data-en]').forEach(e=>e.textContent=e.dataset[lang]);
-  displayPharaohs();displayArtifacts();displayCrafts();displayTopics();
+
+// THEME
+
+function setTheme(mode) {
+
+    document.body.classList.toggle(
+        'light-mode',
+        mode === 'light'
+    );
+
+    document.getElementById('theme-button').textContent =
+        mode === 'dark' ? 'Dark' : 'Light';
 }
 
-function openPharaoh(p){
-  p.selectedLanguage=currentLanguage;
-  location.href='details.html?pharaoh='+encodeURIComponent(JSON.stringify(p));
+
+// LANGUAGE
+
+function setLanguage(lang) {
+
+    currentLanguage = lang;
+
+    document.documentElement.lang = lang;
+
+    document.body.dir = lang === 'ar' ? 'rtl' : 'ltr';
+
+    document.getElementById('site-title').textContent =
+        lang === 'ar' ? 'المتحف المصري' : 'Egyptian Museum';
+
+    document.getElementById('language-button').textContent =
+        lang.toUpperCase();
+
+    document.getElementById('pharaohs-title').textContent =
+        lang === 'ar' ? 'ملوك مصر القديمة' : 'Ancient Egyptian Pharaohs';
+
+    document.getElementById('artifacts-title').textContent =
+        lang === 'ar' ? 'الآثار المصرية القديمة' : 'Ancient Egyptian Artifacts';
+
+    document.getElementById('crafts-title').textContent =
+        lang === 'ar' ? 'الحرف التراثية المصرية' : 'Egyptian Heritage Crafts';
+
+    document.getElementById('crafts-description').textContent =
+        lang === 'ar'
+        ? 'اكتشف الحرف المصرية التقليدية وتعلم كيفية تنفيذها.'
+        : 'Discover traditional Egyptian crafts and learn how they are made.';
+
+    // Hieroglyphs Translation
+
+    document.getElementById('hieroglyphs-title').textContent =
+        lang === 'ar'
+        ? 'تعلم الكتابة المصرية القديمة'
+        : 'Learn Ancient Egyptian Writing';
+
+    document.getElementById('hieroglyphs-description').textContent =
+        lang === 'ar'
+        ? 'اكتشف العلامات الهيروغليفية وتعلم نطقها وكتابتها.'
+        : 'Discover hieroglyphic signs and learn their sounds and forms.';
+
+    document.getElementById('hieroglyphs-button').textContent =
+        lang === 'ar'
+        ? 'تعلم الهيروغليفية'
+        : 'Learn Hieroglyphs';
+
+    // Ancient Customs Translation
+
+    document.getElementById('customs-title').textContent =
+        lang === 'ar'
+        ? 'العادات والتقاليد في مصر القديمة'
+        : 'Ancient Egyptian Customs and Traditions';
+
+    document.getElementById('customs-description').textContent =
+        lang === 'ar'
+        ? 'اكتشف عادات وتقاليد المصريين القدماء.'
+        : 'Discover the customs and traditions of ancient Egypt.';
+
+    document.getElementById('customs-button').textContent =
+        lang === 'ar'
+        ? 'اكتشف العادات القديمة'
+        : 'Explore Ancient Customs';
+
+    displayPharaohs();
+    displayArtifacts();
+    displayCrafts();
 }
-function openArtifact(a){location.href='artifact-details.html?artifact='+encodeURIComponent(JSON.stringify(a))}
-function openCraft(c){location.href='craft-details.html?id='+encodeURIComponent(c.id)}
 
-// One card builder for all sections
-function makeCard(top,title,text,label,action){
-  const card=el('article','card museum-card'), body=el('div','card-body'), btn=el('button','btn btn-primary',label);
-  btn.onclick=action;
-  body.append(el('h5','card-title',title),el('p','card-text',text),btn);
-  card.append(...top,body);
-  return card;
+
+// OPEN PHARAOH DETAILS
+
+function openPharaoh(p) {
+
+    p.selectedLanguage = currentLanguage;
+
+    location.href =
+        'details.html?pharaoh=' +
+        encodeURIComponent(JSON.stringify(p));
 }
 
-function imageTop(item){
-  const img=el('img','card-img-top'), fallback=el('div','image-fallback',pick('Image currently unavailable','الصورة غير متاحة حاليًا'));
-  img.alt=getText(item.name);img.loading='lazy';
-  img.onerror=()=>{img.style.display='none';fallback.style.display='flex'};
-  img.src=item.image;
-  return [img,fallback];
+
+// OPEN ARTIFACT DETAILS
+
+function openArtifact(id) {
+
+    const artifact = allArtifacts.find(item => item.id === id);
+
+    if (!artifact) return;
+
+    location.href =
+        'artifact-details.html?artifact=' +
+        encodeURIComponent(JSON.stringify(artifact));
 }
 
-function fill(id,items,build){document.getElementById(id).replaceChildren(...items.map(build))}
-const more=()=>pick('Read More','اقرأ المزيد');
 
-function displayPharaohs(){fill('pharohs-list',allPharaohs,p=>makeCard(imageTop(p),getText(p.name),getText(p.description),more(),()=>openPharaoh(p)))}
-function displayArtifacts(){fill('artifacts-list',allArtifacts,a=>makeCard(imageTop(a),getText(a.name),getText(a.description),more(),()=>openArtifact(a)))}
-function displayCrafts(){fill('crafts-list',allCrafts,c=>makeCard([el('div','craft-icon',c.icon||'🏺')],getText(c.name),getText(c.description),more(),()=>openCraft(c)))}
-function displayTopics(){fill('topic-sections',topics,([file,en,ar])=>{
-  const section=el('details','section-box'), list=el('div','cards-container');
-  list.append(...(topicData[file]||[]).map(i=>makeCard([el('div','craft-icon',i.icon)],getText(i.name),getText(i.description),more(),
-    ()=>location.href=file+'-details.html?id='+encodeURIComponent(i.id))));
-  section.open=opened.has(file);
-  section.ontoggle=()=>section.open?opened.add(file):opened.delete(file);
-  section.append(el('summary','',pick(en,ar)),list);
-  return section;
-})}
+// OPEN CRAFT DETAILS
 
-function load(file,done){
-  fetch(file).then(r=>{if(!r.ok)throw new Error(file+' not found');return r.json()}).then(done).catch(console.error);
+function openCraft(id) {
+
+    location.href = 'craft-details.html?id=' +
+        encodeURIComponent(id);
 }
-load('egyptian_pharaohs.json',d=>{allPharaohs=d;displayPharaohs()});
-load('egyptian_artifacts.json',d=>{allArtifacts=d;displayArtifacts()});
-load('egyptian_crafts.json',d=>{allCrafts=d;displayCrafts()});
-displayTopics();
-topics.forEach(([file])=>load('egyptian_'+file+'.json',d=>{topicData[file]=d;displayTopics()}));
+
+
+// DISPLAY PHARAOHS
+
+function displayPharaohs() {
+
+    const list = document.getElementById('pharohs-list');
+
+    list.innerHTML = '';
+
+    allPharaohs.forEach(p => {
+
+        const card = document.createElement('article');
+
+        card.className = 'card museum-card';
+
+        const img = document.createElement('img');
+
+        img.src = p.image;
+        img.alt = getText(p.name);
+        img.className = 'card-img-top';
+        img.loading = 'lazy';
+
+        img.onerror = function() {
+
+            this.style.display = 'none';
+
+            const fallback = this.nextElementSibling;
+
+            if (fallback) fallback.style.display = 'flex';
+        };
+
+        const fallback = document.createElement('div');
+
+        fallback.className = 'image-fallback';
+
+        fallback.textContent =
+            currentLanguage === 'ar'
+            ? 'الصورة غير متاحة حاليًا'
+            : 'Image currently unavailable';
+
+        const body = document.createElement('div');
+
+        body.className = 'card-body';
+
+        const title = document.createElement('h5');
+
+        title.className = 'card-title';
+        title.textContent = getText(p.name);
+
+        const desc = document.createElement('p');
+
+        desc.className = 'card-text';
+        desc.textContent = getText(p.description);
+
+        const btn = document.createElement('button');
+
+        btn.className = 'btn btn-primary';
+
+        btn.textContent =
+            currentLanguage === 'ar' ? 'اقرأ المزيد' : 'Read More';
+
+        btn.onclick = () => openPharaoh(p);
+
+        body.append(title, desc, btn);
+
+        card.append(img, fallback, body);
+
+        list.appendChild(card);
+    });
+}
+
+
+// DISPLAY ARTIFACTS
+
+function displayArtifacts() {
+
+    const list = document.getElementById('artifacts-list');
+
+    list.innerHTML = '';
+
+    allArtifacts.forEach(a => {
+
+        const card = document.createElement('article');
+
+        card.className = 'card museum-card';
+
+        const img = document.createElement('img');
+
+        img.src = a.image;
+        img.alt = getText(a.name);
+        img.className = 'card-img-top';
+        img.loading = 'lazy';
+
+        img.onerror = function() {
+
+            this.style.display = 'none';
+
+            const fallback = this.nextElementSibling;
+
+            if (fallback) fallback.style.display = 'flex';
+        };
+
+        const fallback = document.createElement('div');
+
+        fallback.className = 'image-fallback';
+
+        fallback.textContent =
+            currentLanguage === 'ar'
+            ? 'الصورة غير متاحة حاليًا'
+            : 'Image currently unavailable';
+
+        const body = document.createElement('div');
+
+        body.className = 'card-body';
+
+        const title = document.createElement('h5');
+
+        title.className = 'card-title';
+        title.textContent = getText(a.name);
+
+        const desc = document.createElement('p');
+
+        desc.className = 'card-text';
+        desc.textContent = getText(a.description);
+
+        const btn = document.createElement('button');
+
+        btn.className = 'btn btn-primary';
+
+        btn.textContent =
+            currentLanguage === 'ar' ? 'اقرأ المزيد' : 'Read More';
+
+        btn.onclick = () => openArtifact(a.id);
+
+        body.append(title, desc, btn);
+
+        card.append(img, fallback, body);
+
+        list.appendChild(card);
+    });
+}
+
+
+// DISPLAY CRAFTS
+
+function displayCrafts() {
+
+    const list = document.getElementById('crafts-list');
+
+    list.innerHTML = '';
+
+    allCrafts.forEach(craft => {
+
+        const card = document.createElement('article');
+
+        card.className = 'card museum-card';
+
+        const icon = document.createElement('div');
+
+        icon.className = 'craft-icon';
+
+        icon.textContent = craft.icon || '🏺';
+
+        const body = document.createElement('div');
+
+        body.className = 'card-body';
+
+        const title = document.createElement('h5');
+
+        title.className = 'card-title';
+
+        title.textContent = getText(craft.name);
+
+        const desc = document.createElement('p');
+
+        desc.className = 'card-text';
+
+        desc.textContent = getText(craft.description);
+
+        const btn = document.createElement('button');
+
+        btn.className = 'btn btn-primary';
+
+        btn.textContent =
+            currentLanguage === 'ar' ? 'اقرأ المزيد' : 'Read More';
+
+        btn.onclick = () => openCraft(craft.id);
+
+        body.append(title, desc, btn);
+
+        card.append(icon, body);
+
+        list.appendChild(card);
+    });
+}
+
+
+// LOAD PHARAOHS JSON
+
+fetch('egyptian_pharaohs.json')
+
+    .then(response => {
+
+        if (!response.ok) {
+            throw new Error('Pharaoh JSON not found');
+        }
+
+        return response.json();
+
+    })
+
+    .then(data => {
+
+        allPharaohs = data;
+
+        displayPharaohs();
+
+    })
+
+    .catch(error => console.error(error));
+
+
+// LOAD ARTIFACTS JSON
+
+fetch('egyptian_artifacts.json')
+
+    .then(response => {
+
+        if (!response.ok) {
+            throw new Error('Artifacts JSON not found');
+        }
+
+        return response.json();
+
+    })
+
+    .then(data => {
+
+        allArtifacts = data;
+
+        displayArtifacts();
+
+    })
+
+    .catch(error => console.error(error));
+
+
+// LOAD CRAFTS JSON
+
+fetch('egyptian_crafts.json')
+
+    .then(response => {
+
+        if (!response.ok) {
+            throw new Error('Crafts JSON not found');
+        }
+
+        return response.json();
+
+    })
+
+    .then(data => {
+
+        allCrafts = data;
+
+        displayCrafts();
+
+    })
+
+    .catch(error => console.error(error));
+
 </script>
+
+
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
 </body>
 </html>
