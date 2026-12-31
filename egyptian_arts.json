@@ -1,0 +1,98 @@
+[
+  {
+    "id": "music",
+    "icon": "🎶",
+    "name": {
+      "en": "Music",
+      "ar": "الموسيقى"
+    },
+    "description": {
+      "en": "Music accompanied rituals and feasts.",
+      "ar": "صاحبت الموسيقى الطقوس والولائم."
+    },
+    "intro": {
+      "en": "Music accompanied rituals and feasts.",
+      "ar": "صاحبت الموسيقى الطقوس والولائم."
+    },
+    "practice": {
+      "en": "Players used harps, flutes, drums and clappers.",
+      "ar": "استخدم العازفون الهارب والناي والطبول والمصفقات."
+    },
+    "facts": {
+      "en": [
+        "The sistrum was linked to the goddess Hathor."
+      ],
+      "ar": [
+        "ارتبطت الصلاصل بالإلهة حتحور."
+      ]
+    },
+    "source": {
+      "label": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/toah/"
+    }
+  },
+  {
+    "id": "painting",
+    "icon": "🎨",
+    "name": {
+      "en": "Painting",
+      "ar": "الرسم"
+    },
+    "description": {
+      "en": "Paintings decorated tombs, temples and palaces.",
+      "ar": "زينت الرسوم المقابر والمعابد والقصور."
+    },
+    "intro": {
+      "en": "Paintings decorated tombs, temples and palaces.",
+      "ar": "زينت الرسوم المقابر والمعابد والقصور."
+    },
+    "practice": {
+      "en": "Artists used mineral colours and grids to keep proportions.",
+      "ar": "استخدم الفنانون ألوانًا معدنية وشبكات لضبط النسب."
+    },
+    "facts": {
+      "en": [
+        "Heads appear in profile with the eye shown from the front."
+      ],
+      "ar": [
+        "يظهر الرأس من الجانب والعين من الأمام."
+      ]
+    },
+    "source": {
+      "label": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/toah/"
+    }
+  },
+  {
+    "id": "dance",
+    "icon": "💃",
+    "name": {
+      "en": "Dance",
+      "ar": "الرقص"
+    },
+    "description": {
+      "en": "Dance was part of religious and social events.",
+      "ar": "كان الرقص جزءًا من المناسبات الدينية والاجتماعية."
+    },
+    "intro": {
+      "en": "Dance was part of religious and social events.",
+      "ar": "كان الرقص جزءًا من المناسبات الدينية والاجتماعية."
+    },
+    "practice": {
+      "en": "Dancers performed with music and clapping.",
+      "ar": "أدى الراقصون على أنغام الموسيقى والتصفيق."
+    },
+    "facts": {
+      "en": [
+        "Tomb scenes show some acrobatic movements."
+      ],
+      "ar": [
+        "تظهر مناظر المقابر حركات بهلوانية."
+      ]
+    },
+    "source": {
+      "label": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/toah/"
+    }
+  }
+]

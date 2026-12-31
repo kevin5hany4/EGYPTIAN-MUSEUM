@@ -1,0 +1,98 @@
+[
+  {
+    "id": "doctors",
+    "icon": "🩺",
+    "name": {
+      "en": "Doctors",
+      "ar": "الأطباء"
+    },
+    "description": {
+      "en": "Egypt had trained healers, some with specialities.",
+      "ar": "عرفت مصر أطباء مدربين ولبعضهم تخصصات."
+    },
+    "intro": {
+      "en": "Egypt had trained healers, some with specialities.",
+      "ar": "عرفت مصر أطباء مدربين ولبعضهم تخصصات."
+    },
+    "practice": {
+      "en": "Treatment combined practical methods with prayers and magic.",
+      "ar": "جمع العلاج بين الوسائل العملية والصلوات والسحر."
+    },
+    "facts": {
+      "en": [
+        "Hesy-Re is known for an early title linked to dentistry."
+      ],
+      "ar": [
+        "يُعرف حسي رع بلقب مبكر مرتبط بطب الأسنان."
+      ]
+    },
+    "source": {
+      "label": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/toah/"
+    }
+  },
+  {
+    "id": "medicines",
+    "icon": "🌿",
+    "name": {
+      "en": "Medicines",
+      "ar": "الأدوية"
+    },
+    "description": {
+      "en": "Remedies used plants, minerals and animal products.",
+      "ar": "استُخدمت في العلاج النباتات والمعادن ومنتجات حيوانية."
+    },
+    "intro": {
+      "en": "Remedies used plants, minerals and animal products.",
+      "ar": "استُخدمت في العلاج النباتات والمعادن ومنتجات حيوانية."
+    },
+    "practice": {
+      "en": "They were prepared as drinks, ointments and bandages.",
+      "ar": "كانت تُحضَّر كمشروبات ومراهم وضمادات."
+    },
+    "facts": {
+      "en": [
+        "Honey was often applied to wounds."
+      ],
+      "ar": [
+        "كثيرًا ما وُضع العسل على الجروح."
+      ]
+    },
+    "source": {
+      "label": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/toah/"
+    }
+  },
+  {
+    "id": "papyri",
+    "icon": "📜",
+    "name": {
+      "en": "Medical Papyri",
+      "ar": "البرديات الطبية"
+    },
+    "description": {
+      "en": "Medical knowledge was written on papyrus.",
+      "ar": "دُوِّنت المعارف الطبية على البردي."
+    },
+    "intro": {
+      "en": "Medical knowledge was written on papyrus.",
+      "ar": "دُوِّنت المعارف الطبية على البردي."
+    },
+    "practice": {
+      "en": "The texts describe symptoms and treatments.",
+      "ar": "تصف النصوص الأعراض وطرق العلاج."
+    },
+    "facts": {
+      "en": [
+        "Key examples are the Ebers and Edwin Smith papyri."
+      ],
+      "ar": [
+        "من أهمها بردية إيبرس وبردية إدوين سميث."
+      ]
+    },
+    "source": {
+      "label": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/toah/"
+    }
+  }
+]

@@ -1,0 +1,98 @@
+[
+  {
+    "id": "nile",
+    "icon": "🌊",
+    "name": {
+      "en": "The Nile",
+      "ar": "نهر النيل"
+    },
+    "description": {
+      "en": "The Nile made farming possible.",
+      "ar": "جعل النيل الزراعة ممكنة."
+    },
+    "intro": {
+      "en": "The Nile made farming possible.",
+      "ar": "جعل النيل الزراعة ممكنة."
+    },
+    "practice": {
+      "en": "Its yearly flood left fertile silt on the fields.",
+      "ar": "كان فيضانه السنوي يترك طميًا خصبًا في الحقول."
+    },
+    "facts": {
+      "en": [
+        "The seasons were Akhet, Peret and Shemu."
+      ],
+      "ar": [
+        "الفصول هي آخت (الفيضان) وبرت (الإنبات) وشمو (الحصاد)."
+      ]
+    },
+    "source": {
+      "label": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/toah/"
+    }
+  },
+  {
+    "id": "crops",
+    "icon": "🌾",
+    "name": {
+      "en": "Crops",
+      "ar": "المحاصيل"
+    },
+    "description": {
+      "en": "Farmers grew food and fibre crops.",
+      "ar": "زرع الفلاحون محاصيل للغذاء والنسيج."
+    },
+    "intro": {
+      "en": "Farmers grew food and fibre crops.",
+      "ar": "زرع الفلاحون محاصيل للغذاء والنسيج."
+    },
+    "practice": {
+      "en": "Grain made bread and beer, and flax made linen.",
+      "ar": "صُنع من الحبوب الخبز والجعة، ومن الكتان الأقمشة."
+    },
+    "facts": {
+      "en": [
+        "Emmer wheat and barley were main crops."
+      ],
+      "ar": [
+        "كان قمح الإيمر والشعير محصولين أساسيين."
+      ]
+    },
+    "source": {
+      "label": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/toah/"
+    }
+  },
+  {
+    "id": "irrigation",
+    "icon": "💧",
+    "name": {
+      "en": "Irrigation",
+      "ar": "الري"
+    },
+    "description": {
+      "en": "Water was guided to the fields.",
+      "ar": "وُجِّهت المياه إلى الحقول."
+    },
+    "intro": {
+      "en": "Water was guided to the fields.",
+      "ar": "وُجِّهت المياه إلى الحقول."
+    },
+    "practice": {
+      "en": "Canals and earth banks formed basins that held floodwater.",
+      "ar": "كونت القنوات والجسور الترابية أحواضًا تحتجز مياه الفيضان."
+    },
+    "facts": {
+      "en": [
+        "The shaduf lifted water and spread in the New Kingdom."
+      ],
+      "ar": [
+        "انتشر الشادوف لرفع المياه في الدولة الحديثة."
+      ]
+    },
+    "source": {
+      "label": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/toah/"
+    }
+  }
+]

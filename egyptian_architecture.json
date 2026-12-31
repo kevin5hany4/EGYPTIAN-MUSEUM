@@ -1,0 +1,98 @@
+[
+  {
+    "id": "temples",
+    "icon": "🏛️",
+    "name": {
+      "en": "Temples",
+      "ar": "المعابد"
+    },
+    "description": {
+      "en": "Temples were houses for the gods.",
+      "ar": "كانت المعابد بيوتًا للآلهة."
+    },
+    "intro": {
+      "en": "Temples were houses for the gods.",
+      "ar": "كانت المعابد بيوتًا للآلهة."
+    },
+    "practice": {
+      "en": "They had gateways, courts, columned halls and a sanctuary.",
+      "ar": "ضمت الصروح والأفنية وصالات الأعمدة وقدس الأقداس."
+    },
+    "facts": {
+      "en": [
+        "Karnak grew over many centuries."
+      ],
+      "ar": [
+        "توسع الكرنك عبر قرون طويلة."
+      ]
+    },
+    "source": {
+      "label": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/toah/"
+    }
+  },
+  {
+    "id": "pyramids",
+    "icon": "🔺",
+    "name": {
+      "en": "Pyramids",
+      "ar": "الأهرامات"
+    },
+    "description": {
+      "en": "Pyramids were royal tombs.",
+      "ar": "كانت الأهرامات مقابر ملكية."
+    },
+    "intro": {
+      "en": "Pyramids were royal tombs.",
+      "ar": "كانت الأهرامات مقابر ملكية."
+    },
+    "practice": {
+      "en": "Organised teams cut, moved and set the stone blocks.",
+      "ar": "قطعت فرق منظمة الأحجار ونقلتها ورصتها."
+    },
+    "facts": {
+      "en": [
+        "Djoser's Step Pyramid is linked to the architect Imhotep."
+      ],
+      "ar": [
+        "يرتبط هرم زوسر المدرج بالمهندس إيمحتب."
+      ]
+    },
+    "source": {
+      "label": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/toah/"
+    }
+  },
+  {
+    "id": "tombs",
+    "icon": "🚪",
+    "name": {
+      "en": "Tombs",
+      "ar": "المقابر"
+    },
+    "description": {
+      "en": "Tomb forms changed over time.",
+      "ar": "تغيرت أشكال المقابر مع الزمن."
+    },
+    "intro": {
+      "en": "Tomb forms changed over time.",
+      "ar": "تغيرت أشكال المقابر مع الزمن."
+    },
+    "practice": {
+      "en": "They included mastabas, pyramids and rock-cut tombs.",
+      "ar": "شملت المصاطب والأهرامات والمقابر المنحوتة في الصخر."
+    },
+    "facts": {
+      "en": [
+        "New Kingdom kings were buried in the Valley of the Kings."
+      ],
+      "ar": [
+        "دُفن ملوك الدولة الحديثة في وادي الملوك."
+      ]
+    },
+    "source": {
+      "label": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/toah/"
+    }
+  }
+]

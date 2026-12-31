@@ -1,0 +1,98 @@
+[
+  {
+    "id": "homes",
+    "icon": "🏠",
+    "name": {
+      "en": "Homes",
+      "ar": "المنازل"
+    },
+    "description": {
+      "en": "Most homes were built of mudbrick.",
+      "ar": "بُنيت معظم المنازل بالطوب اللبن."
+    },
+    "intro": {
+      "en": "Most homes were built of mudbrick.",
+      "ar": "بُنيت معظم المنازل بالطوب اللبن."
+    },
+    "practice": {
+      "en": "Flat roofs were used for work, storage and rest.",
+      "ar": "استُخدمت الأسطح المستوية للعمل والتخزين والراحة."
+    },
+    "facts": {
+      "en": [
+        "Wealthy homes were larger and some had gardens."
+      ],
+      "ar": [
+        "كانت بيوت الأثرياء أكبر ولبعضها حدائق."
+      ]
+    },
+    "source": {
+      "label": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/toah/"
+    }
+  },
+  {
+    "id": "food",
+    "icon": "🍞",
+    "name": {
+      "en": "Food",
+      "ar": "الأطعمة"
+    },
+    "description": {
+      "en": "Bread was the basic food.",
+      "ar": "كان الخبز الغذاء الأساسي."
+    },
+    "intro": {
+      "en": "Bread was the basic food.",
+      "ar": "كان الخبز الغذاء الأساسي."
+    },
+    "practice": {
+      "en": "People ate onions, lentils, dates, figs and fish.",
+      "ar": "أكل الناس البصل والعدس والتمر والتين والأسماك."
+    },
+    "facts": {
+      "en": [
+        "Meat was less common for poorer people."
+      ],
+      "ar": [
+        "كان اللحم أقل توفرًا للفقراء."
+      ]
+    },
+    "source": {
+      "label": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/toah/"
+    }
+  },
+  {
+    "id": "games",
+    "icon": "🎲",
+    "name": {
+      "en": "Games",
+      "ar": "الألعاب"
+    },
+    "description": {
+      "en": "Adults and children enjoyed play.",
+      "ar": "استمتع الكبار والصغار باللعب."
+    },
+    "intro": {
+      "en": "Adults and children enjoyed play.",
+      "ar": "استمتع الكبار والصغار باللعب."
+    },
+    "practice": {
+      "en": "They had board games, balls and toys.",
+      "ar": "عرفوا ألعاب الطاولة والكرات والدمى."
+    },
+    "facts": {
+      "en": [
+        "Senet is a famous game; its exact rules are uncertain."
+      ],
+      "ar": [
+        "السنت لعبة شهيرة وقواعدها الدقيقة غير مؤكدة."
+      ]
+    },
+    "source": {
+      "label": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/toah/"
+    }
+  }
+]

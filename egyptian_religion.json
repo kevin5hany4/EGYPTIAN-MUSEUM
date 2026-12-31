@@ -1,0 +1,98 @@
+[
+  {
+    "id": "gods",
+    "icon": "☀️",
+    "name": {
+      "en": "Gods and Goddesses",
+      "ar": "الآلهة"
+    },
+    "description": {
+      "en": "Egyptians worshipped many gods linked to nature and life.",
+      "ar": "عبد المصريون آلهة كثيرة ارتبطت بالطبيعة والحياة."
+    },
+    "intro": {
+      "en": "Egyptians worshipped many gods linked to nature and life.",
+      "ar": "عبد المصريون آلهة كثيرة ارتبطت بالطبيعة والحياة."
+    },
+    "practice": {
+      "en": "Ra was tied to the sun, Osiris to the afterlife, and Isis to protection and magic.",
+      "ar": "ارتبط رع بالشمس، وأوزوريس بالعالم الآخر، وإيزيس بالحماية والسحر."
+    },
+    "facts": {
+      "en": [
+        "Many towns had their own local deity."
+      ],
+      "ar": [
+        "كان لكثير من المدن معبود محلي."
+      ]
+    },
+    "source": {
+      "label": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/toah/"
+    }
+  },
+  {
+    "id": "mummification",
+    "icon": "⚱️",
+    "name": {
+      "en": "Mummification",
+      "ar": "التحنيط"
+    },
+    "description": {
+      "en": "Mummification preserved the body for the afterlife.",
+      "ar": "كان التحنيط لحفظ الجسد للحياة الأخرى."
+    },
+    "intro": {
+      "en": "Mummification preserved the body for the afterlife.",
+      "ar": "كان التحنيط لحفظ الجسد للحياة الأخرى."
+    },
+    "practice": {
+      "en": "Embalmers removed organs, dried the body with natron, then wrapped it in linen.",
+      "ar": "كان المحنطون يستخرجون الأعضاء ويجففون الجسد بالنطرون ثم يلفونه بالكتان."
+    },
+    "facts": {
+      "en": [
+        "The full process could take about 70 days."
+      ],
+      "ar": [
+        "قد تستغرق العملية كلها نحو 70 يومًا."
+      ]
+    },
+    "source": {
+      "label": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/toah/"
+    }
+  },
+  {
+    "id": "afterlife",
+    "icon": "⚖️",
+    "name": {
+      "en": "Life After Death",
+      "ar": "الحياة بعد الموت"
+    },
+    "description": {
+      "en": "Egyptians hoped to live again after death.",
+      "ar": "أمل المصريون في حياة جديدة بعد الموت."
+    },
+    "intro": {
+      "en": "Egyptians hoped to live again after death.",
+      "ar": "أمل المصريون في حياة جديدة بعد الموت."
+    },
+    "practice": {
+      "en": "The heart was weighed against the feather of Maat, the symbol of truth and order.",
+      "ar": "كان القلب يوزن مقابل ريشة ماعت رمز الحق والنظام."
+    },
+    "facts": {
+      "en": [
+        "The Book of the Dead is a collection of funerary spells."
+      ],
+      "ar": [
+        "كتاب الموتى مجموعة من التعاويذ الجنائزية."
+      ]
+    },
+    "source": {
+      "label": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/toah/"
+    }
+  }
+]
